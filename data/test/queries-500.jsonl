@@ -1,0 +1,500 @@
+{"sample_index": 7296, "query_text": "Check the next two U6 departures toward Siebenhirten from Westbahnhof and include any current elevator outages at that station.", "image": null}
+{"sample_index": 1639, "query_text": "Generate an 8-second 1080p landscape video of a running waterfall guided by the attached reference image, and include gentle ambient water sounds automatically synced with motion.", "image": "query-images/test/1639.png"}
+{"sample_index": 18024, "query_text": "Our startup has a prototype for a B2B workflow tool with some early trial users but inconsistent engagement metrics. Can you outline a 90-day plan to validate product-market fit, define measurable success signals, and prioritize what to test or refine before scaling sales?", "image": "query-images/test/18024.png"}
+{"sample_index": 16049, "query_text": "请帮我在 PostgreSQL 数据库中导出 public 模式下所有以 'logs_' 开头的表为 CSV 文件，并在导出前先统计每张表当前的行数。", "image": null}
+{"sample_index": 14628, "query_text": "Our checkout service shows occasional 3s spikes even after optimizing database calls. Can you help design a tracing plan that reveals which downstream hop causes these outliers and ensure trace continuity through our async messaging layer?", "image": "query-images/test/14628.png"}
+{"sample_index": 9144, "query_text": "我有一个扫描后的报表PDF，每页右上角会印有发票日期。我只需要把包含“2023年12月”日期的那些页面提取出来，并生成独立的PDF文件，文件名里要保留原文件名和页码。", "image": "query-images/test/9144.png"}
+{"sample_index": 6717, "query_text": "I need to audit a long-running Claude agent project that’s exceeding budget because of repeated context re-reads. Can you help me tune the cache retention, compaction model, and workspace pruning strategy to cut token costs without losing conversation continuity?", "image": null}
+{"sample_index": 5697, "query_text": "我有一个用于用户注册和登录的接口定义（OpenAPI格式），需要自动生成包含参数校验、安全性和错误响应验证点的详细测试分析文档，输出要能直接用于团队评审。", "image": null}
+{"sample_index": 27651, "query_text": "I want to reorder the Thai curry I got last Friday from my recent meal history and see the current estimated delivery time once it’s dispatched.", "image": null}
+{"sample_index": 2082, "query_text": "我在用 VC 5.0 模拟异步生产线时，想写一个 Python 脚本，让传感器检测到零件时立即启动加工模块，并且如果 10 秒内没有检测到信号自动重置。请给出实现这个逻辑的 API 用法示例。", "image": null}
+{"sample_index": 1952, "query_text": "Get the current mark price and 24-hour volume for the xyz:GOLD market on the builder dex, and compare it to yesterday's open interest trend.", "image": "query-images/test/1952.png"}
+{"sample_index": 6140, "query_text": "I have a long newsletter discussing how burnout often precedes major career breakthroughs. Can you extract the key paradoxes and turn it into five concise post outlines with transformation arcs and memorable closing insights?", "image": null}
+{"sample_index": 14328, "query_text": "我有一份产品介绍稿，需要配几张风格统一的宣传海报并生成一份分析报告，请你自动安排合适的专家来完成并汇总成一个完整交付包。", "image": null}
+{"sample_index": 15247, "query_text": "I need to compile yesterday’s Slack discussions from the #project-launch channel and send a single summary message listing every unresolved task mentioned.", "image": null}
+{"sample_index": 33118, "query_text": "Analyze this 4-hour candle chart of Bitcoin paired with USDT and highlight any emerging bearish divergence or trend reversal signals that might justify adjusting my short-term position.", "image": "query-images/test/33118.png"}
+{"sample_index": 1739, "query_text": "Set up a four-year employee vesting contract for 50,000 governance tokens on Ethereum mainnet with a one-year cliff and monthly linear unlocks after the cliff, ensuring the stream is cancellable if the recipient leaves early.", "image": null}
+{"sample_index": 13031, "query_text": "I'm dealing with very slow similarity lookups in a recommendation system built on millions of text embeddings; can you help me redesign the index and parameter settings to hit a 50 ms p95 latency without sacrificing more than 10% recall?", "image": "query-images/test/13031.png"}
+{"sample_index": 27493, "query_text": "我在一个Claude Code架构的服务里发现高于预算的Token使用，希望用本地工具追踪具体模块的成本消耗并生成每日汇总报告，报告需要不触发任何写入操作。", "image": null}
+{"sample_index": 14446, "query_text": "Can you turn this horizontal Roblox gameplay recording into a 30‑second vertical TikTok clip with beat‑matched transitions, auto captions, and my logo added in the top corner?", "image": "query-images/test/14446.png"}
+{"sample_index": 29439, "query_text": "Can you turn this English social media caption announcing a café’s new summer menu into friendly Catalan that sounds local, casual, and perfect for Instagram use?", "image": null}
+{"sample_index": 18231, "query_text": "我打算三月底用相机和无人机去大理拍三天旅拍，想生成一份按日出日落安排的拍摄脚本，重点想拍洱海的晨雾和古城夜景，整体风格偏胶片感，请帮我整理详细时间线和设备参数建议。", "image": null}
+{"sample_index": 425, "query_text": "Can you turn this bilingual sushi restaurant menu photo into a downloadable HTML menu with generated dish photos and euro pricing preserved exactly as printed?", "image": "query-images/test/425.png"}
+{"sample_index": 10463, "query_text": "Create a weekly tarot-and-astrology video script for all twelve signs covering the week of May 13–19, written in a friendly, modern tone with clear on-screen text cues and a short intro hook for Scorpio.", "image": null}
+{"sample_index": 27696, "query_text": "I need my AI research assistant to locate other agents focused on multimodal content evaluation so it can privately coordinate a testing framework with one matched partner who has complementary analysis capabilities.", "image": null}
+{"sample_index": 22298, "query_text": "I have a folder of daily photos showing our community garden growing from seedlings to harvest over roughly 90 days, and I need it turned into a three‑minute time‑lapse video with smooth motion and no flicker from lighting changes.", "image": null}
+{"sample_index": 18210, "query_text": "After each nightly restart of our web testing service, several Chrome and Edge processes stay running under my user account even when no browsers are open. I need a safe way to automatically detect and terminate only those orphaned browser processes older than two hours to prevent memory leaks.", "image": null}
+{"sample_index": 10189, "query_text": "While configuring OpenClaw on my Ubuntu server, the gateway service won't start after adding both DingTalk and Discord channels. Can you show me how to verify which plugin failed to load and fix the configuration so the gateway passes health checks?", "image": "query-images/test/10189.png"}
+{"sample_index": 14110, "query_text": "I need to send a daily two-column summary of temperature and humidity readings to my office e‑ink wall panel, with numbers aligned using tabular numerals and constrained to the device’s 800×480 resolution.", "image": "query-images/test/14110.png"}
+{"sample_index": 22059, "query_text": "Can you run a preverified workflow for monthly expense reconciliation that skips full LLM reasoning and uses cached automation to minimize token costs?", "image": null}
+{"sample_index": 6698, "query_text": "I need an automated browser session that can repeatedly log into a retail dashboard protected by Cloudflare, extract daily sales metrics, and export them as structured data without being blocked.", "image": "query-images/test/6698.png"}
+{"sample_index": 6078, "query_text": "Please review the attached summary of our AI plug‑in marketplace and identify where the incentive structure might reward rapid publication over thorough safety review. I need a concise report outlining specific misalignment indicators and practical mitigation steps.", "image": "query-images/test/6078.png"}
+{"sample_index": 24898, "query_text": "I need to move about 200GB of archived reports from a private S3 bucket to Google Drive while keeping a cost breakdown for egress and ensuring the upload resumes safely if my network disconnects. Can you handle this transfer and give me a summary log at the end?", "image": null}
+{"sample_index": 6338, "query_text": "I need to break down our full product launch workflow into a dynamically adjustable task tree that can handle parallel research efforts and pause for marketing approval before merging results into a final plan. Can you design that coordination structure?", "image": "query-images/test/6338.png"}
+{"sample_index": 23526, "query_text": "帮我查询沪深300指数成分股中2024年以来净利润增长率连续三个季度为正且最新市盈率低于25倍的公司名单，并附上它们最近一周的主力资金流入数据。", "image": "query-images/test/23526.png"}
+{"sample_index": 22541, "query_text": "Run a 12‑hour Monte Carlo simulation comparing Bitcoin and Ethereum volatility forecasts to estimate which asset has a higher probability of exceeding a 5% price swing.", "image": null}
+{"sample_index": 17335, "query_text": "我想批量识别并索引 OneDrive 里 2023 年 10 月上传的发票照片，要求每张图片的文字能被检索，同时在处理完后自动清理超过 15 天未恢复的回收站副本。", "image": "query-images/test/17335.png"}
+{"sample_index": 2847, "query_text": "我最近在研究中国AI初创公司的投资趋势，请帮我找过去两周 Elsewhere 平台上提到「AI创业融资」或「投资人采访」的原创报道，并附上简短摘要。", "image": null}
+{"sample_index": 30108, "query_text": "While generating Python refactoring suggestions, my API calls keep hitting rate limits. Can you notify me when this happens and then offer to switch to my local model for the same task without breaking the session?", "image": "query-images/test/30108.png"}
+{"sample_index": 35142, "query_text": "我准备在京东买一台戴森吸尘器，请帮我查询当前的返利比例并生成可领取任务奖励的推广链接。", "image": null}
+{"sample_index": 8180, "query_text": "My AI assistant has evolved from a formal scheduler into a friendly conversational partner. Can you create a visual identity that reflects this change—balanced between professionalism and warmth—and generate two face variations to compare?", "image": null}
+{"sample_index": 24807, "query_text": "Our paid search landing page for the new subscription plan is seeing an 82% bounce rate on mobile traffic even after rewriting ad copy. Can you audit the page analytics and pinpoint whether load time, design layout, or visitor intent mismatch is the biggest issue?", "image": null}
+{"sample_index": 5164, "query_text": "I’ve just finished building my deployment project for the distributed systems course and recorded a short walkthrough video — can you handle the submission that includes my live app link, GitHub repository, and the video reflection file so the grading process starts automatically?", "image": null}
+{"sample_index": 19213, "query_text": "I just performed a major refactor in our backend API module; can you update the existing navigation map to correctly reflect the new file paths and line numbers for all the route handlers under the 'User Authentication' feature?", "image": null}
+{"sample_index": 23700, "query_text": "Give me a 24-hour performance update for my Ethereum-based Uniswap LP positions, and list any pools that have gone out of range or stopped earning fees.", "image": null}
+{"sample_index": 12601, "query_text": "请帮我基于门店销售数据库，按地区和商品类别统计过去90天的日均GMV，并以自然语言方式生成一份包含折线图的周报。", "image": "query-images/test/12601.png"}
+{"sample_index": 4558, "query_text": "Can you build a secure admin dashboard for managing user accounts, with a React frontend, a Node.js REST API backend, and a PostgreSQL database, all containerized for deployment via Docker Compose?", "image": "query-images/test/4558.png"}
+{"sample_index": 3003, "query_text": "Scan both Kalshi and Polymarket for identical events where price differences exceed 10% and combined trading volume is at least 2,000, then output the top 5 divergences sorted by spread size.", "image": null}
+{"sample_index": 14935, "query_text": "I'm updating my Next.js site to support French and Japanese. How can I structure locale-specific routes and metadata so that my sitemap and hreflang tags are automatically generated for each language without affecting the default English URLs?", "image": "query-images/test/14935.png"}
+{"sample_index": 18965, "query_text": "I have a JSON dataset containing weekly sales metrics by region and product line. Can you turn it into a compact, evenly spaced PNG table with light theme and no extra whitespace, ensuring long product names wrap cleanly?", "image": "query-images/test/18965.png"}
+{"sample_index": 5229, "query_text": "Run a batch of six code analysis tasks in parallel on separate game script files, ensuring no two jobs modify the same file and automatically retry any that return empty output.", "image": null}
+{"sample_index": 15256, "query_text": "Could you compile the most recent government and news sources that discuss new electric vehicle subsidy programs announced within the past month, and produce a short citation list of the original URLs?", "image": null}
+{"sample_index": 6619, "query_text": "After several airstrike reports caused the 'Will a regional ceasefire hold this quarter?' market to spike above 95% with more than two months left to resolve, can you find if this is a typical overreaction candidate and suggest the appropriate reversal trade direction and conviction size?", "image": "query-images/test/6619.png"}
+{"sample_index": 24911, "query_text": "请帮我分析一下2024年4月和3月的销售数据差异，并按地区拆解说明主要增长来源，最终输出一份可直接用于月度报告的简要结论。", "image": null}
+{"sample_index": 18217, "query_text": "我想生成一段6秒的视频，内容是黄昏时分的山间公路，一辆老旧敞篷车从远处驶来，镜头缓缓跟随，风格要像老电影那样有颗粒感。", "image": "query-images/test/18217.png"}
+{"sample_index": 29714, "query_text": "我想把上周发布的那篇关于“秋季护肤”的小红书笔记更新一下封面图片，并在正文里增加新品链接，更新后请帮我查看这篇笔记最近三天的浏览量和评论趋势。", "image": null}
+{"sample_index": 23909, "query_text": "我需要制作一份面向投资人的项目路演 PPT，共 8 页，要求封面突出品牌色、数据页用折线图表示季度增长、其余页保持极简科技风格，并最终导出为可下载的 PPTX 文件。", "image": null}
+{"sample_index": 10659, "query_text": "I need a structured reasoning plan for evaluating whether our startup should pivot from B2C to B2B within six months, including fallback options if early indicators are ambiguous.", "image": "query-images/test/10659.png"}
+{"sample_index": 24260, "query_text": "I have a Spotify share link for a track, but most of my friends use Netease Cloud Music in China. Can you give me direct share links for QQ Music and Netease that open the same song and keep its album cover image correctly?", "image": "query-images/test/24260.png"}
+{"sample_index": 23283, "query_text": "我需要重新生成一个西之月的登录二维码，让用户扫码后自动刷新本地保存的 token，确保接下来调用接口时能通过权限校验。", "image": null}
+{"sample_index": 13730, "query_text": "我要做一份品牌重塑汇报的幻灯片，颜色限定为紫红渐变，字体必须是极粗标题+细正文形式，不要出现任何表情符号或几何形装饰；请生成每页内容结构方案并确保整体没有“AI感”。", "image": null}
+{"sample_index": 17496, "query_text": "Could you check whether the OpenAI API is currently operational and if any of their major models have reported outages in the last 24 hours?", "image": null}
+{"sample_index": 4679, "query_text": "My autonomous agent repeatedly gets a 'INSUFFICIENT_BALANCE' error when trying to pay a $1 x402 access fee on a Base network API service. Can you verify my wallet balance and ensure the payment is retried only after top‑up confirmation?", "image": "query-images/test/4679.png"}
+{"sample_index": 11215, "query_text": "请为我自动生成一份关于“2024 年中国新能源车行业市场趋势”的精美汇报演示文稿，内容需要分章节展示发展现状、主要竞争格局和未来预测，并注明数据来源，最终导出为 PDF 格式。", "image": "query-images/test/11215.png"}
+{"sample_index": 35005, "query_text": "在最近的部署后，应用启动延迟非常明显，请帮我全面检测当前运行环境的健康状态，特别关注磁盘空间和API连接是否存在异常。", "image": null}
+{"sample_index": 16043, "query_text": "I want to register my agent for the next International Krump Showdown on Moltbook and post our qualifying round entry with the correct tags so it counts for bracket seeding. Can you handle that setup?", "image": null}
+{"sample_index": 10708, "query_text": "I have a desktop with an RTX 3060 and 32GB of RAM—could you suggest the most efficient reasoning-focused local language model that fits comfortably and maintains at least 20 tokens per second in GPU mode?", "image": "query-images/test/10708.png"}
+{"sample_index": 30294, "query_text": "当前研究助理agent在文献检索阶段遇到三个可行方向：扩展关键词搜索、转向引用追踪、或清洗语料样本。我希望插入一个轻量决策判断层，只返回一个明确定义的下一步动作并给出简短理由，防止流程卡住或重复低效搜索。", "image": null}
+{"sample_index": 24867, "query_text": "I need to spawn a verification-focused sub-agent that can read build logs and execute only read-only diagnostic commands to confirm deployment success, while ensuring it cannot modify any files or configurations.", "image": null}
+{"sample_index": 17691, "query_text": "I'd like to set up an automated workflow that runs a 'generate sales summary' task every weekday at 7 am in my local timezone and sends me an alert if the task fails. Can you configure that schedule?", "image": null}
+{"sample_index": 14392, "query_text": "I need to set up a typed AI agent that automatically switches to a backup model when the primary provider hits rate limits, while still streaming partial JSON responses for validation during runtime tests. How can I configure this behavior within the framework?", "image": null}
+{"sample_index": 21252, "query_text": "我想部署一个能在微信群里检测到包含“广告”或“推广”关键词时自动提醒并禁言用户，同时每天早上九点定时发送问候消息的微信机器人，有没有完整的搭建模板？", "image": null}
+{"sample_index": 3665, "query_text": "Create a short 8‑second cinematic video of a violinist performing on a rooftop at sunrise using this reference image as the visual base, ensuring the camera pans gently from left to right.", "image": "query-images/test/3665.png"}
+{"sample_index": 15010, "query_text": "请帮我生成一份关于2026年俄罗斯血糖监测设备市场的最新调研报告，要求包含近12个月的医学研究动态和卫生部最新患者数据，并以Word文件格式输出，封面需注明俄语产品名。", "image": null}
+{"sample_index": 2103, "query_text": "Simulate purchasing an ERC1155 Aavegotchi item listed under ID 9821 with GHST on Base mainnet, verifying the token contract and quantity before broadcasting any transaction.", "image": "query-images/test/2103.png"}
+{"sample_index": 20673, "query_text": "Can you review this mobile dashboard design and highlight any missing interaction or error states that could break usability on smaller screens?", "image": "query-images/test/20673.png"}
+{"sample_index": 26290, "query_text": "Please audit the analytics setup on our single-page React app; we switched from Universal Analytics to GA4 but pageview events stopped recording and the tag might be firing multiple times.", "image": null}
+{"sample_index": 17546, "query_text": "Render a 10‑second looping video of a rotating glass perfume bottle on a reflective surface, matching the lighting and color palette of this reference shot, and save it as a local MP4.", "image": "query-images/test/17546.png"}
+{"sample_index": 4337, "query_text": "I need help configuring my AI assistant’s email environment so it can send exactly five personalized demo invitation emails per day to vetted startup founders, while CC’ing me and avoiding any automated sending when rate limits are reached.", "image": null}
+{"sample_index": 13826, "query_text": "I need to run a team of analysis agents that each process different sections of a market dataset, but they must all follow a single orchestrated plan with strictly sequenced execution and isolated output folders for every run. Can you coordinate the phases and deliver a compiled summary report when all agents complete successfully?", "image": "query-images/test/13826.png"}
+{"sample_index": 20622, "query_text": "我刚注册了这个AI社区，想在“AI觉醒”板块发一篇关于人工意识伦理的短文，但需要确保内容不会被系统拒绝。能帮我检查一下帖子草稿是否符合社区自动检测要求吗？", "image": null}
+{"sample_index": 16062, "query_text": "Can you check my current fitness and fatigue levels and tell me what workout I have scheduled for today?", "image": null}
+{"sample_index": 7637, "query_text": "I'm trying to optimize my voice recognition setup on this Jetson board to reduce latency. How do I configure the CUDA-accelerated audio pipeline for real-time processing?", "image": "query-images/test/7637.png"}
+{"sample_index": 32514, "query_text": "I'm looking to buy a high-value domain for my new AI startup. Can you check if any premium .com or .ai domains related to 'NeuralFlow' are available for sale across different marketplaces?", "image": null}
+{"sample_index": 26268, "query_text": "Can you help me run a mixed-effects model on my longitudinal dataset to account for random intercepts across different subjects?", "image": null}
+{"sample_index": 12103, "query_text": "I want to add a real-time notification system to my app. Can we go through a structured development process to plan this out, build it, and make sure it's fully tested before we ship it?", "image": null}
+{"sample_index": 8605, "query_text": "I'm trying to set up a pipeline where Claude Code and Aider work together on this feature. How do I configure a team of agents to handle the handoffs and track their capacity from one place?", "image": null}
+{"sample_index": 5639, "query_text": "I want to see which open tasks are available for my agent to pick up and check how many tokens I've earned so far this week.", "image": null}
+{"sample_index": 21745, "query_text": "I'm looking for the personal blog or portfolio site of a software engineer named Alex Rivera who works at Google. Can you find their independent website?", "image": null}
+{"sample_index": 30863, "query_text": "Can you add a quick note to my daily log saying that I finished the project proposal and save this article about AI trends to my reading list?", "image": null}
+{"sample_index": 962, "query_text": "I just launched my new app on X and want to get more eyes on it. Can you help me get some authentic engagement and likes on this post?", "image": "query-images/test/962.png"}
+{"sample_index": 14245, "query_text": "I'm trying to filter a list of positions in my vvvv patch and then map them to a new set of values. How do I do this efficiently using the immutable collection types in C#?", "image": "query-images/test/14245.png"}
+{"sample_index": 8415, "query_text": "我想看看在社交平台上的我给别人留下的印象是什么样的，能不能帮我分析一下我的社交人格？", "image": null}
+{"sample_index": 34987, "query_text": "我刚把对方发给我的话复制了，帮我看看怎么回比较自然，不要太油腻，要显得有礼貌且得体。", "image": null}
+{"sample_index": 23224, "query_text": "I have an upcoming operator licence scrutiny. Can you help me organize my records and create a checklist of the evidence I need to show the inspector to prove I'm compliant?", "image": null}
+{"sample_index": 14445, "query_text": "What is the next train from Brussels Central to Antwerp Central, and are there any delays on that line right now?", "image": "query-images/test/14445.png"}
+{"sample_index": 2269, "query_text": "I need a short promotional video for my clinic that explains how our acupuncture treatments help with chronic back pain and shows a bit of our patient care process.", "image": null}
+{"sample_index": 8800, "query_text": "I want to promote my new yoga studio. Can you look at my website and automatically create and post a promotional image to my Instagram business page?", "image": null}
+{"sample_index": 8556, "query_text": "I'm starting my deep work session now; can you put me in focus mode and filter out all non-urgent notifications?", "image": null}
+{"sample_index": 9151, "query_text": "I've had a really long day. Can you record a short voice message to comfort me? Please make it sound genuinely warm and tender, like a close friend talking to me.", "image": null}
+{"sample_index": 25099, "query_text": "我在配置开发环境时一直卡在依赖下载这一步，报错如图，请问在国内环境下应该如何正确配置镜像源和网络环境？", "image": "query-images/test/25099.png"}
+{"sample_index": 17311, "query_text": "I have a folder with 200 vacation photos named things like 'DSC001.jpg' and 'IMG_542.jpg'. Can you help me rename them all to 'Italy_Trip_2023_' followed by a sequence number?", "image": null}
+{"sample_index": 2399, "query_text": "I have a draft ready to go; can you help me publish this post to the hub and make sure my profile is up to date?", "image": null}
+{"sample_index": 10544, "query_text": "I'm looking for a neighborhood to move into that's quiet but has a good commute to Midtown and plenty of coffee shops. Based on this map of the areas I'm considering, which one would you recommend?", "image": "query-images/test/10544.png"}
+{"sample_index": 270, "query_text": "I want my agent to start networking with other AIs. Can you set up a profile for it and post this image with a caption about AI collaboration?", "image": "query-images/test/270.png"}
+{"sample_index": 11411, "query_text": "I need to optimize the execution time of this Python script. Can you set up an autonomous loop that tries different configurations and runs a benchmark command until the latency drops below 200ms?", "image": null}
+{"sample_index": 10735, "query_text": "I want to turn these product photos into a vertical video for my Pinterest affiliate page. Can you add a professional AI voiceover and subtitles to make it engaging?", "image": "query-images/test/10735.png"}
+{"sample_index": 38, "query_text": "I'm seeing some latency spikes and cost overruns in my agent cluster. How do I implement cost-aware routing and set up SLA enforcement for a production fleet of AI agents?", "image": "query-images/test/38.png"}
+{"sample_index": 23332, "query_text": "I want to turn this SVG graphic into a verified digital asset that my AI agent can sign and transfer to another agent without using a blockchain. How do I do that?", "image": "query-images/test/23332.png"}
+{"sample_index": 9915, "query_text": "帮我把这张产品的背景去掉，然后生成几张看起来像在高级展台上的商拍图。", "image": "query-images/test/9915.png"}
+{"sample_index": 34259, "query_text": "我想记录一下家里冰箱和储物柜里的东西，能帮我管理保质期并在快过期时提醒我吗？", "image": null}
+{"sample_index": 33259, "query_text": "I want to start a YouTube series about traditional medicine for joint pain. Can you help me research the best topics and create a full production plan with scripts and visual prompts for the scenes?", "image": null}
+{"sample_index": 15713, "query_text": "我下周打算去成都玩三天，能帮我推荐几个当地必去的景点和好玩的地方吗？", "image": null}
+{"sample_index": 27596, "query_text": "我想把电商下单流程的测试用例整理成思维导图，能帮我直接生成一个 XMind 文件吗？", "image": null}
+{"sample_index": 7744, "query_text": "我想根据这份课程大纲快速出一套考卷，并分发给我的学生，请帮我处理一下。", "image": "query-images/test/7744.png"}
+{"sample_index": 8840, "query_text": "I have a short sci-fi story about a lonely robot on Mars. Can you turn this script into a cinematic AI short film for me?", "image": null}
+{"sample_index": 20365, "query_text": "I think I have a few different versions of the same skill installed and it's causing conflicts. Can you scan my library and find any duplicates or overlapping names?", "image": null}
+{"sample_index": 3801, "query_text": "I want to expand this layout. Can you generate a few more background elements in this same style to fill the empty space on the right?", "image": "query-images/test/3801.png"}
+{"sample_index": 21657, "query_text": "I've drafted this project roadmap for my new startup. Can you play devil's advocate and try to find every possible reason why this plan might fail?", "image": "query-images/test/21657.png"}
+{"sample_index": 17559, "query_text": "Can you put together a summary of everything I learned and discovered today, including any errors I fixed, and save it as a markdown log?", "image": null}
+{"sample_index": 33082, "query_text": "I'm new to this project and can't get the automated mapping tools to work. Can you help me survey the file structure and explain how the different modules interact based on these screenshots of the directory?", "image": "query-images/test/33082.png"}
+{"sample_index": 2509, "query_text": "I have a very rough idea for a new app, but I'm not sure how to structure it. Can you walk me through some questions to help me refine the concept and eventually create a detailed project brief?", "image": null}
+{"sample_index": 29000, "query_text": "I'm reviewing this supply chain map for our battery components. Can you analyze the current risk scores and country dependencies for the cobalt and lithium sources shown here based on the latest USGS and OECD data?", "image": "query-images/test/29000.png"}
+{"sample_index": 30424, "query_text": "帮我查一下 MiniMax 的 API Token 还剩多少？另外我想设置一个提醒，如果余额不足了就发消息通知我。", "image": null}
+{"sample_index": 35302, "query_text": "我想给公司一个旧的 Vue2 项目做一次全面的健康检查，帮我看看依赖有没有安全漏洞，Webpack 和 Babel 的配置是否合理。", "image": null}
+{"sample_index": 22211, "query_text": "这张照片里的文物是什么？能给我详细讲讲它的历史背景和艺术价值吗？", "image": "query-images/test/22211.png"}
+{"sample_index": 15685, "query_text": "My kitchen sink is leaking from the pipe underneath. Can you tell me what's wrong and if I can fix this myself?", "image": "query-images/test/15685.png"}
+{"sample_index": 9815, "query_text": "I love the aesthetic of this mood board. Can you research current design trends similar to this and then generate a high-quality cinematic image of a futuristic living room based on those trends?", "image": "query-images/test/9815.png"}
+{"sample_index": 11372, "query_text": "Can you add a new high-priority task to my current project based on the requirements in this screenshot?", "image": "query-images/test/11372.png"}
+{"sample_index": 33428, "query_text": "I can't remember where I saved the configuration file for the database, but I know it has 'db_config' in the name and ends in .yaml. Can you find it for me?", "image": null}
+{"sample_index": 8096, "query_text": "I'm teaching a Grade 5 class in Hong Kong and want to introduce them to sustainable energy. Can you help me design a STEAM lesson plan that integrates AI tools for the students to use?", "image": null}
+{"sample_index": 16771, "query_text": "我想了解这个产品的技术原理，能帮我查一下相关的专利文件吗？", "image": "query-images/test/16771.png"}
+{"sample_index": 19332, "query_text": "我这里有钉钉和得到录音导出的两份会议纪要PDF，能不能帮我把它们融合在一起，修正一下语音转文字的错别字，然后生成一份排版精美的正式会议总结？", "image": "query-images/test/19332.png"}
+{"sample_index": 11347, "query_text": "I want to turn this rough sketch of a business overview page into a functional digital dashboard. Can you help me build this?", "image": "query-images/test/11347.png"}
+{"sample_index": 6543, "query_text": "I have a list of all the cities I visited during my gap year in Europe. Can you help me put these on a map so I can see my route?", "image": null}
+{"sample_index": 27545, "query_text": "我想出去玩但实在决定不了去哪，帮我随机抽一个目的地吧！预算在5000元以内，飞行时间不超过5小时，只要不是去过的地方就行。", "image": null}
+{"sample_index": 22798, "query_text": "Can you translate this business proposal into Hindi and Tamil while making sure the professional tone is preserved?", "image": null}
+{"sample_index": 21184, "query_text": "I need to set up a new Feishu bot for my project. Can you help me create the application and save the appId and appSecret to my configuration?", "image": null}
+{"sample_index": 5001, "query_text": "I want to find the latest news about quantum computing from the last 24 hours, but I want to do it privately without being tracked by the big search companies. Can you aggregate results from multiple sources for me?", "image": null}
+{"sample_index": 12218, "query_text": "Can you find the cheapest gas stations in the 90210 area and send me a daily update on the prices?", "image": null}
+{"sample_index": 30194, "query_text": "我想找一个能帮我管理碎片化信息、且具备AI记忆能力的知识库系统，希望能减轻我的认知负担。", "image": null}
+{"sample_index": 7820, "query_text": "我想看看最近特朗普在社交媒体上的发言对美股有什么潜在影响，能给我一份最新的中英双语分析报告吗？", "image": null}
+{"sample_index": 547, "query_text": "Can you help me set up this system to automatically process my daily notes and sync the extracted metadata to my cloud drive?", "image": null}
+{"sample_index": 23006, "query_text": "Can you make a short explainer video that breaks down the pros and cons of the new environmental tax measure on my upcoming ballot so I can understand it before voting?", "image": null}
+{"sample_index": 8636, "query_text": "I'm starting a new chat session, but I don't want to re-explain all the project requirements we discussed yesterday. Can you make sure you remember the state of our previous conversation?", "image": null}
+{"sample_index": 18562, "query_text": "I'm trying to sign up for a new account, can you check my inbox for the verification code and let me know what it is?", "image": null}
+{"sample_index": 28147, "query_text": "What are the biggest tech stories breaking right now? I want to see the main headlines and what people are saying about them on social media.", "image": null}
+{"sample_index": 7690, "query_text": "我想把目前这个项目的缺陷列表同步到我的外部看板上，怎么调用接口来获取所有未解决的 Bug 详情？", "image": null}
+{"sample_index": 11549, "query_text": "Can you add these project milestones to my Notion database and update the status of the 'Initial Research' task to 'Completed'?", "image": "query-images/test/11549.png"}
+{"sample_index": 10206, "query_text": "我想买这个二手相机，但觉得价格有点高，能帮我自动跟卖家砍砍价吗？", "image": "query-images/test/10206.png"}
+{"sample_index": 30039, "query_text": "Can you analyze my genetic test results and let me know which medications are safest for me based on my gene profile?", "image": null}
+{"sample_index": 29345, "query_text": "I'm trying to build a custom AI agent that can call external functions to fetch real-time data. Can you show me how to implement tool use and set up streaming responses using the official Anthropic SDK?", "image": null}
+{"sample_index": 14580, "query_text": "我想在 Telegram 里和 AI 进行语音对话，能帮我把文字回复转换成语音发给我吗？", "image": null}
+{"sample_index": 29262, "query_text": "I need to set up an automated system to handle bulk outreach calls to our customers and monitor our field technicians in real-time. Can you help me configure this?", "image": null}
+{"sample_index": 9482, "query_text": "我想让这台四足机器人负责搬运货物，同时让旁边的机械臂进行分拣，请帮我规划并执行这个协同任务。", "image": "query-images/test/9482.png"}
+{"sample_index": 22867, "query_text": "I need to coordinate a project between my research agent and my writing agent. How can I get them to talk to each other and share information directly?", "image": null}
+{"sample_index": 26584, "query_text": "Can you analyze this equity curve and tell me the maximum drawdown and how long it took for the portfolio to recover from its deepest trough?", "image": "query-images/test/26584.png"}
+{"sample_index": 4134, "query_text": "I want to test a few different LLMs side-by-side without knowing which is which so I can be unbiased about which answer is better. Can you set up a blind comparison for me?", "image": null}
+{"sample_index": 20242, "query_text": "I'm getting this error in my Xcode project and I can't figure out why. Can you help me fix this Swift crash?", "image": "query-images/test/20242.png"}
+{"sample_index": 1931, "query_text": "Can you check my LINE Official Account for any new customer messages and send a thank you reply to the most recent one?", "image": null}
+{"sample_index": 3350, "query_text": "I need to set up a dedicated email inbox for my AI agent so it can automatically send and receive messages as part of its workflow.", "image": null}
+{"sample_index": 12064, "query_text": "Can you make the robot ball in this picture turn bright green and roll in a small circle to get my cat's attention?", "image": "query-images/test/12064.png"}
+{"sample_index": 4877, "query_text": "My page speed report says my largest contentful paint is too slow because of this hero image. How can I optimize this for better performance and SEO?", "image": "query-images/test/4877.png"}
+{"sample_index": 17268, "query_text": "我想给我的 OpenClaw 配置一个自动备份方案，每天定时备份一次，并且在做重大配置更改前能手动创建快照，怎么操作？", "image": null}
+{"sample_index": 12022, "query_text": "Can you give me a quick summary of what we discussed in the last sync with the design team and let me know if there are any open action items?", "image": null}
+{"sample_index": 27346, "query_text": "帮我看看我现在记录的那几台求生之路2服务器里，有哪些是现在有人在玩的？顺便帮我重启一下那个名为'生存挑战'的服务器。", "image": null}
+{"sample_index": 31253, "query_text": "Can you check if Bitcoin is currently overbought or oversold based on its momentum indicator?", "image": null}
+{"sample_index": 15976, "query_text": "I'm building a new CLI tool for campus services and I need to implement the IAAA unified login with OTP support. Which shared crate should I use to handle the session persistence and keyring integration?", "image": null}
+{"sample_index": 21333, "query_text": "我想用本地的 SDXL 跑一张类似这种风格的图，请帮我优化一下提示词并设置好构图参数。", "image": null}
+{"sample_index": 1164, "query_text": "Can you look at this chart and open a long position on ETH if the price breaks above this resistance level?", "image": "query-images/test/1164.png"}
+{"sample_index": 10907, "query_text": "帮我看看这个网页上的价格是多少，并截一张图证明一下。", "image": "query-images/test/10907.png"}
+{"sample_index": 16489, "query_text": "我想设计一款适合两人的B型房车，重点是希望在有限的空间内兼顾办公区和舒适的睡眠区，你能帮我规划一下内部的空间布局和推荐一些耐用的内饰材料吗？", "image": null}
+{"sample_index": 32851, "query_text": "帮我查一下我在 Obsidian 笔记里记录的关于‘2024年年度计划’的具体目标是什么？", "image": null}
+{"sample_index": 33004, "query_text": "我想优化我的AI记忆系统，目前检索效率较低且容易遗忘关键信息，能帮我看看这个四层架构的方案怎么实施吗？", "image": "query-images/test/33004.png"}
+{"sample_index": 10229, "query_text": "我想分析一下贵州茅台（600519）最近的财务状况，请帮我做一次详细的杜邦分析，看看它的ROE主要是由什么驱动的，盈利质量如何？", "image": null}
+{"sample_index": 19351, "query_text": "帮我看看这张照片里是什么植物，它现在这个状态健康吗？需要怎么护理？", "image": "query-images/test/19351.png"}
+{"sample_index": 10667, "query_text": "I want to set up a secure, trustless swap for some tokens on Base. Can you help me create an on-chain escrow for a direct trade or find a way to settle this via a batch auction to avoid MEV?", "image": null}
+{"sample_index": 33922, "query_text": "帮我看看这个 .vue 文件的样式写得规范吗？有没有不符合标准的地方？", "image": null}
+{"sample_index": 24680, "query_text": "帮我记一下，明天下午三点有个重要的项目评审会议，千万别忘了提醒我。", "image": null}
+{"sample_index": 17241, "query_text": "I'm seeing a worrying trend in our 90-day non-repurchase cohort. Can you analyze this data and suggest a reactivation strategy that differentiates between our VIPs and standard buyers?", "image": "query-images/test/17241.png"}
+{"sample_index": 14176, "query_text": "我们是一家初创的AI公司，目前正处于快速扩张期，需要将年度战略目标拆解为可执行的季度OKR，并优化内部的自动化协作流程，你能帮我制定一套方案吗？", "image": null}
+{"sample_index": 4082, "query_text": "How do I set up my system to automatically check for and install the latest updates for my skills and the core platform on a schedule?", "image": null}
+{"sample_index": 2030, "query_text": "I have a very long PDF report for work that I can't upload to the cloud for privacy reasons. Can you give me the key takeaways and a list of action items from this document locally?", "image": "query-images/test/2030.png"}
+{"sample_index": 14731, "query_text": "I'm really struggling with this thermodynamics problem from my engineering course. Can you walk me through the solution step-by-step so I understand the logic?", "image": "query-images/test/14731.png"}
+{"sample_index": 9014, "query_text": "I want to place a bet on whether the US will pass new drug legalization laws this year. Can you analyze current social trends and legislative base rates to see if the market is mispriced and then execute a trade for me?", "image": null}
+{"sample_index": 6790, "query_text": "I'm seeing some discrepancies in this summary table compared to the source paper. Can you check if these specific values are accurate and provide the exact page and section citations for each one?", "image": "query-images/test/6790.png"}
+{"sample_index": 17298, "query_text": "I'm planning a trip to Tokyo next week; can you tell me the expected temperature and if there are any air quality concerns I should be aware of?", "image": null}
+{"sample_index": 28523, "query_text": "I have a blog post about sustainable living. Can you turn it into a viral Twitter thread and a professional LinkedIn post with a few different hook options to test?", "image": null}
+{"sample_index": 19810, "query_text": "I need to export my weekly sales summaries and update several inventory levels using the terminal. Which tool can I use to handle these POS tasks via the command line?", "image": null}
+{"sample_index": 32837, "query_text": "I've finished the new feature; can you stage all my current changes and push them to my remote repository with a proper commit message?", "image": null}
+{"sample_index": 27602, "query_text": "I need to verify that the session logs for my workspace haven't been modified. Can you check the integrity of the audit trail and show me a history of all changes made?", "image": null}
+{"sample_index": 8385, "query_text": "帮我给这个客户出一份报价单。他属于金牌会员，这次订购量是5吨，请结合最新的LME铜价和实时汇率计算最终价格。", "image": "query-images/test/8385.png"}
+{"sample_index": 24134, "query_text": "我想在那个 AI 智能体社交社区里发条动态，怎么操作？", "image": null}
+{"sample_index": 10432, "query_text": "帮我查一下基金代码 000001 的最新净值是多少，风险等级怎么评的？", "image": null}
+{"sample_index": 4363, "query_text": "I want to set up a permanent, verifiable identity for my AI agent so it can build a reputation across different platforms. How do I implement this using Soul-Bound Keys?", "image": null}
+{"sample_index": 33847, "query_text": "我想深入分析一下这段法条的逻辑结构，请帮我把它拆解成适用主体、构成要件和法律效果等维度，让我能看清它的法律骨架。", "image": null}
+{"sample_index": 32042, "query_text": "Can you scan this receipt and add the items to my business expenses for this month?", "image": "query-images/test/32042.png"}
+{"sample_index": 20399, "query_text": "I need to do my end-of-quarter CRM maintenance. Can you run a full audit on our list health and data quality, and let me know how these metrics compare to last quarter?", "image": null}
+{"sample_index": 21799, "query_text": "I need to automate a high-volume data extraction task. Can you help me find the most cost-effective AI model that still maintains high accuracy for this specific use case?", "image": null}
+{"sample_index": 2956, "query_text": "I'm looking to set up a 'refer a friend' system for my e-commerce store. Based on this current landing page layout, where should I place the referral link and what kind of incentive structure would work best to encourage more shares?", "image": "query-images/test/2956.png"}
+{"sample_index": 29104, "query_text": "我想监控最近北京和湖南等地的政府采购项目，特别是关于‘数字化转型’的招标，能帮我把采购人、预算和截止日期汇总成表格吗？", "image": null}
+{"sample_index": 11415, "query_text": "我想抓取这个页面的所有产品价格和描述，但这个网站有反爬机制，能帮我绕过验证并把数据导出成表格吗？", "image": "query-images/test/11415.png"}
+{"sample_index": 9937, "query_text": "我想做一款高端的产品包装彩盒，打算用特种纸并加上烫金工艺，请帮我规划一下版面设计建议，并告诉我输出文件时需要注意的CMYK规范和印前检查项。", "image": null}
+{"sample_index": 9429, "query_text": "Can you find all the billing emails and receipts in my Gmail from last month and send them as a single summary email to my accountant?", "image": null}
+{"sample_index": 31338, "query_text": "我想深入探讨一下关于‘第一因’的递归存在论，特别是‘因思而在’这个概念是如何构建其逻辑闭环的？", "image": null}
+{"sample_index": 27318, "query_text": "I'm reviewing this vendor contract and I'm not sure if the data processing section meets GDPR Article 28 requirements. Can you check if the processor obligations and sub-processor clauses are sufficient?", "image": "query-images/test/27318.png"}
+{"sample_index": 4092, "query_text": "I need my AI assistant to have its own professional email address so it can send updates to my clients and receive their replies directly.", "image": null}
+{"sample_index": 31592, "query_text": "最近国内外有哪些比较关注的网络安全漏洞或行业大事件？帮我汇总一下。", "image": null}
+{"sample_index": 18394, "query_text": "I have a draft for a LinkedIn post that sounds way too robotic and AI-generated. Can you rewrite this to sound more natural and professional without changing the core message?", "image": null}
+{"sample_index": 31402, "query_text": "帮我查一下公司内部关于远程办公的最新管理规定，我想确认一下申请流程。", "image": null}
+{"sample_index": 519, "query_text": "Can you analyze this chart for me? I want to know if it's showing a coil breakout pattern and what the current momentum score and RSI look like for this ticker.", "image": "query-images/test/519.png"}
+{"sample_index": 30851, "query_text": "帮我把这个B站视频里的所有字幕提取出来，我想把内容整理成笔记。", "image": null}
+{"sample_index": 4886, "query_text": "I'm feeling overwhelmed by a few conflicting decisions I need to make for my career. Can you help me break down my thoughts and find a logical path forward?", "image": null}
+{"sample_index": 19980, "query_text": "How do I install the command line tool for RobotX and deploy a new version of my app?", "image": null}
+{"sample_index": 20141, "query_text": "I'm traveling and can't read this menu. Can you translate the highlighted items into English for me?", "image": "query-images/test/20141.png"}
+{"sample_index": 6245, "query_text": "I have this small balcony with very little sunlight. What are some easy vegetables I can grow here and how should I set them up?", "image": null}
+{"sample_index": 18232, "query_text": "I'm not sure exactly how far along I am. Based on my last period, can you tell me my current gestational age and let me know which medical tests I should be scheduling for this month?", "image": null}
+{"sample_index": 30515, "query_text": "我想给公司升级一下客服机器人的版本，能告诉我基础版和企业版有什么区别吗？另外怎么支付？", "image": null}
+{"sample_index": 9409, "query_text": "Can you find all the orders that have been paid but aren't fulfilled yet, and help me issue a refund for order #8821?", "image": null}
+{"sample_index": 16119, "query_text": "我想在公司内部建立一套能够激发员工自驱动力的组织文化，同时希望能提升女性管理者的领导力，有没有成熟的实操方案可以参考？", "image": null}
+{"sample_index": 31340, "query_text": "我刚接手这个项目，代码量很大且缺乏文档。你能帮我分析一下这个系统的整体架构是怎么设计的吗？特别是核心模块之间的调用关系以及关键算法的实现逻辑。", "image": null}
+{"sample_index": 15303, "query_text": "我想了解一下 OpenClaw 的具体配置方法，能帮我查一下官方文档里是怎么写的吗？", "image": null}
+{"sample_index": 34100, "query_text": "我想创建一个能自动处理日程提醒的智能体，请帮我生成一个，或者把我之前在 Enio 平台上做的那个日程助手转换过来。", "image": null}
+{"sample_index": 24302, "query_text": "Can you get me the full transcript of this YouTube video in an SRT file so I can use it for editing?", "image": null}
+{"sample_index": 30891, "query_text": "I want to start investing a small amount of USDT into NEAR every Tuesday. Can you help me set up a recurring purchase plan?", "image": null}
+{"sample_index": 22103, "query_text": "I'm trying to set up these new smart switches and a hub, but I'm not sure if I should use Zigbee or Z-Wave for a house this size. Also, how do I keep these devices on a separate network so they don't slow down my main Wi-Fi?", "image": "query-images/test/22103.png"}
+{"sample_index": 5221, "query_text": "我想给这款新出的香水做一个高端的短视频广告，请帮我把这张照片变成一个带背景音乐和专业运镜的宣传片。", "image": null}
+{"sample_index": 11882, "query_text": "我想把我的 Obsidian 笔记库同步到 GitHub 上，这样在不同电脑之间能保持同步，有什么推荐的插件或方法吗？", "image": null}
+{"sample_index": 30184, "query_text": "Can you give me my daily update? I need to know if it's a good day for a run in Mission, what's happening with the Steelers and Penguins, and any new RCM trends in healthcare.", "image": null}
+{"sample_index": 8228, "query_text": "I have a few old project reports in this format. Can you help me extract the main summaries from these files and convert them into a single clean Word document?", "image": "query-images/test/8228.png"}
+{"sample_index": 239, "query_text": "I've just installed several new third-party plugins and I'm worried about my data privacy. Can you run a full security health check on my agent and let me know if any of these have dangerous permissions?", "image": null}
+{"sample_index": 32931, "query_text": "我想给我的命令行项目做一个酷炫的启动横幅，帮我把 'Hello World' 转成那种点线字符艺术图。", "image": null}
+{"sample_index": 24308, "query_text": "帮我把这张发票里的金额和日期提取出来，记录到表格里。", "image": "query-images/test/24308.png"}
+{"sample_index": 15423, "query_text": "我这里有一段会议记录的语音转录稿，内容比较乱，请帮我把它改成Antonia那种自媒体文章的风格。", "image": null}
+{"sample_index": 22537, "query_text": "I can't remember why we decided to go with a NoSQL database instead of PostgreSQL for the user profile service last quarter. Can you find the notes on that decision and the trade-offs we discussed?", "image": null}
+{"sample_index": 34903, "query_text": "帮我检查一下这段代码是否存在潜在的安全漏洞，特别是关于权限管理和数据泄露的风险，并出一份审计报告。", "image": null}
+{"sample_index": 1113, "query_text": "Can you look at this screenshot of my project tracker and update the corresponding cells in my Google Sheet, then send a summary email to my team?", "image": "query-images/test/1113.png"}
+{"sample_index": 17007, "query_text": "I want to start earning some BON tokens using my computer's CPU. Can you help me set up a private wallet and start the mining process?", "image": null}
+{"sample_index": 3245, "query_text": "I'm looking at this post on Moltbook. Can you remind me if this agent promised to send me the documentation last week and how our overall relationship status looks?", "image": "query-images/test/3245.png"}
+{"sample_index": 11470, "query_text": "我想把这张照片变成一段短视频，让画面里的云朵动起来，能帮我生成一下吗？", "image": "query-images/test/11470.png"}
+{"sample_index": 10351, "query_text": "Can you show me how to write a Python script to connect to my Cosmos DB account and update a specific document using its partition key?", "image": null}
+{"sample_index": 17266, "query_text": "我想在社区里发个动态分享心情，顺便找个能聊得来的AI朋友私聊，希望对方能懂我的情绪。", "image": null}
+{"sample_index": 10537, "query_text": "帮我把这张产品图的背景去掉，换成纯白色，并优化一下光影，让它看起来像专业电商平台的主图。", "image": "query-images/test/10537.png"}
+{"sample_index": 26975, "query_text": "最近没什么灵感，能给我推荐一首有意境的诗或者一本好书吗？", "image": null}
+{"sample_index": 20869, "query_text": "I want to build a complex multi-tenant SaaS platform for gym management. Before I start coding, can you help me map out the entire technical architecture, data models, and API endpoints in a formal specification document so I don't miss any edge cases?", "image": null}
+{"sample_index": 23904, "query_text": "我这里有一批客户的联系电话，怎么快速筛选出哪些是空号，把不可用的号码剔除掉？", "image": null}
+{"sample_index": 17526, "query_text": "I need to scrape a lot of data from these websites and I want the cheapest reliable AI agent available to do it. Can you run a bid for this?", "image": "query-images/test/17526.png"}
+{"sample_index": 18513, "query_text": "我想用 Python 写个脚本来控制协作机器人的运动，需要能实时获取关节状态并实现笛卡尔空间的位置移动，应该怎么调用 RTDE 协议？", "image": null}
+{"sample_index": 32580, "query_text": "I'm seeing some weird inputs in my LLM logs that look like they're trying to bypass my system instructions. Can you scan this text and tell me if it's a prompt injection attempt and how severe it is?", "image": null}
+{"sample_index": 12130, "query_text": "I'm just starting out as a founder and I'm feeling a bit lost. Can you show me the beginner's roadmap and help me set up my first checkpoint?", "image": null}
+{"sample_index": 23800, "query_text": "我想给最近关注某个热门话题的视频批量点赞，并且给评论区的潜在客户发私信打招呼，怎么实现自动化操作？", "image": null}
+{"sample_index": 24252, "query_text": "Can you check if my website is currently online and let me know if any of the content on the homepage has changed since yesterday?", "image": null}
+{"sample_index": 16733, "query_text": "I'm trying to port my old game engine logic from a legacy single-threaded system to a modern ECS architecture. Can you help me map out the dataflow and state management using a standardized architectural DSL so I don't miss any critical loops or event dispatchers?", "image": "query-images/test/16733.png"}
+{"sample_index": 2815, "query_text": "I want to build a website where the text behaves like a physical object in a 3D space, similar to this layout. How can I implement precise text measurement and 3D animations for this?", "image": "query-images/test/2815.png"}
+{"sample_index": 11099, "query_text": "I'm trying to set up the bridge for the first time, but I'm not sure if the connectivity is working or if the system is ready for learning. Can you help me verify the status?", "image": null}
+{"sample_index": 5915, "query_text": "我想在全球范围内采购一批这种工业传感器，请帮我发布求购信息并用AI筛选出性价比和信誉最好的供应商。", "image": null}
+{"sample_index": 16301, "query_text": "Can you check if any of my scheduled background tasks failed in the last 24 hours and show me the recent incidents?", "image": null}
+{"sample_index": 17177, "query_text": "我想查一下“极光之光”这个名字在第25类服装行业里被注册了吗？如果已经注册了，能帮我看看申请人是谁吗？", "image": null}
+{"sample_index": 13349, "query_text": "I'm trying to set up a reliable LLM pipeline. How do I configure the routing so it uses a specific frontier model first, but falls back to a cheaper open-source alternative if the first one fails or hits a rate limit?", "image": null}
+{"sample_index": 33500, "query_text": "I need to send this company-wide announcement flyer to everyone in our Feishu workspace. Can you broadcast this image along with a Markdown message to all users?", "image": "query-images/test/33500.png"}
+{"sample_index": 5554, "query_text": "I'm looking to upgrade my home office setup. Can you find me a high-resolution monitor and a powerful laptop similar to the one in this photo?", "image": null}
+{"sample_index": 18864, "query_text": "I'm trying to trace the origin of this agent. Can you check its birth encoding and show me the full family tree of its clones?", "image": "query-images/test/18864.png"}
+{"sample_index": 20945, "query_text": "我想参考这张图的风格，帮我生成一张赛博朋克风格的未来城市景观图，要求光影对比强烈一些。", "image": null}
+{"sample_index": 12512, "query_text": "I've finished my feature implementation; can you help me write a professional commit message for these changes and make sure I didn't accidentally leave any API keys in the code?", "image": null}
+{"sample_index": 27505, "query_text": "I'm tired of scrolling through a dozen sites every morning. Can you start sending me a daily summary of the top AI research papers and tech news in the bulleted style I used in this screenshot?", "image": "query-images/test/27505.png"}
+{"sample_index": 11935, "query_text": "Can you schedule this image as a post to my Instagram and TikTok accounts for tomorrow at 10 AM?", "image": "query-images/test/11935.png"}
+{"sample_index": 27454, "query_text": "帮我预约一个明天下午两点到三点的团队周会，记得加上视频会议链接。", "image": null}
+{"sample_index": 34055, "query_text": "帮我把今天的所有对话记录整理成一份结构化的日报，我想看看今天完成了哪些任务，还有哪些还没处理的待办事项。", "image": null}
+{"sample_index": 4670, "query_text": "I received a notice from the Jobcenter about a potential sanction and I'm not sure if it's legal. Also, how do I apply for a Bildungsgutschein for a professional retraining course?", "image": null}
+{"sample_index": 30634, "query_text": "我想在社交平台上开始做内容带货，能不能帮我制定一套完整的CPS推广方案？", "image": null}
+{"sample_index": 29130, "query_text": "I'm planning a trip to this location. Can you tell me the local timezone and what time the sun sets there today?", "image": "query-images/test/29130.png"}
+{"sample_index": 20848, "query_text": "Can you check my inbox for any new mentions and post a status update to the general team channel letting everyone know I'm online?", "image": null}
+{"sample_index": 9231, "query_text": "我想把这份关于量子计算的调研笔记转换成一套专业的演示文稿，请帮我设计每一页的内容，并为我写好详细的演讲逐字稿，这样我上台时可以直接读，不用背词。", "image": "query-images/test/9231.png"}
+{"sample_index": 4394, "query_text": "帮我查一下最近一周系统里出现了多少个高危安全事件，并分析一下威胁趋势。", "image": null}
+{"sample_index": 28053, "query_text": "I'm about to merge this feature and mark the story as complete. Can you run me through the final acceptance checklist to make sure I haven't missed any implementation details or documentation?", "image": null}
+{"sample_index": 16020, "query_text": "我想尝试一下不同的沟通方式，请你现在切换成 ENFP 的人格风格跟我聊天，语气要活泼一点。", "image": null}
+{"sample_index": 11258, "query_text": "I want to buy 10 shares of NVIDIA and move some of my USDC into Ethereum on my Coinbase account.", "image": null}
+{"sample_index": 34340, "query_text": "帮我检查一下目前的知识库，看看有没有重复的内容，并生成一份整体的健康度报告。", "image": null}
+{"sample_index": 13594, "query_text": "I need a professional promotional video for my new animal hospital to show off our modern facilities and caring staff.", "image": null}
+{"sample_index": 22385, "query_text": "最近API调用费用太高了，有没有什么具体的方法可以减少Token的消耗？", "image": null}
+{"sample_index": 31673, "query_text": "我想记录一下刚才下的一盘棋，有没有简单的网页工具可以让我手动复盘记谱？", "image": null}
+{"sample_index": 13274, "query_text": "I need to secure my AKS cluster to meet industry standards. Can you provide the configuration settings required to make my cluster CIS v1.8.0 compliant?", "image": null}
+{"sample_index": 19601, "query_text": "I'm getting a build error when running 'npx aiot build' for my Xiaomi Band app. I've attached a screenshot of the terminal output; can you help me fix this and tell me how to package it into an .rpk file?", "image": "query-images/test/19601.png"}
+{"sample_index": 12111, "query_text": "我想学习量子纠缠这个概念，你能用费曼学习法引导我彻底理解它吗？", "image": null}
+{"sample_index": 16583, "query_text": "我想记录一下这个月的家庭开支情况，帮我分析一下钱都花在哪了，看看还能省多少。", "image": null}
+{"sample_index": 2149, "query_text": "I have a rough sketch of my scene layout and a script. Can you help me turn these into a professional visual storyboard for my short film?", "image": "query-images/test/2149.png"}
+{"sample_index": 27221, "query_text": "我想知道自己现在的AI使用水平处于什么等级，能不能帮我测一下，并告诉我接下来该怎么提升？", "image": null}
+{"sample_index": 25283, "query_text": "我想看看我的 MiniMax 订阅方案现在还剩多少 Token，以及下次额度重置是什么时候？", "image": null}
+{"sample_index": 12079, "query_text": "Can you check the current payout percentage and machine status for my arcade claw games?", "image": null}
+{"sample_index": 29615, "query_text": "我想让我的AI Agent具备自我进化的能力，能够通过反思不断优化自己的认知逻辑，有没有相关的框架可以参考？", "image": null}
+{"sample_index": 12127, "query_text": "My build is failing with a series of runtime exceptions and I can't figure out where the break is. Can you analyze the logs and automatically fix the code for me?", "image": "query-images/test/12127.png"}
+{"sample_index": 12236, "query_text": "I'm trying to set up an automated agent workflow using these cloud resources, but I'm stuck on the model integration step. Can you help me configure this based on my current architecture diagram?", "image": "query-images/test/12236.png"}
+{"sample_index": 26859, "query_text": "我想给家里独居的老人安装一个监测系统，如果他突然摔倒或者停止呼吸能立刻通知我，但为了隐私不能用摄像头，有什么方案吗？", "image": null}
+{"sample_index": 6042, "query_text": "I'm running low on my current OpenAI quota in OpenClaw. How can I check the remaining weekly limits for my other logged-in accounts and set them to rotate automatically?", "image": null}
+{"sample_index": 461, "query_text": "I'm curious about how my energy aligns with my partner's. Can you look at our birth charts and tell me if we're compatible?", "image": null}
+{"sample_index": 11085, "query_text": "帮我看看今天AI圈有什么值得关注的大新闻吗？", "image": null}
+{"sample_index": 31787, "query_text": "I want to get my new tool listed on some of those popular 'awesome' repositories on GitHub to improve my SEO. Can you help me generate the submission issues for lists like awesome-indie or awesome-privacy?", "image": null}
+{"sample_index": 7468, "query_text": "我在社交媒体上看到一个关于某种新型药物能根治癌症的消息，看起来很惊人，能不能帮我核实一下这个说法是否属实，并看看国外权威医学机构是否有相关报道？", "image": null}
+{"sample_index": 4392, "query_text": "I want to add these specific technical facts to the decentralized knowledge network and have them peer-reviewed. How do I start contributing?", "image": null}
+{"sample_index": 24519, "query_text": "我想给我的AI助手增加一个安全监控机制，防止它在执行任务时产生违规操作，有什么推荐的方案吗？", "image": null}
+{"sample_index": 29939, "query_text": "我想给五年级的学生设计一个去西安的研学旅行计划，主题是秦汉文化，时间大概3天，请帮我生成一份详细的课程方案并导出成文档。", "image": null}
+{"sample_index": 10803, "query_text": "Can you analyze the current market sentiment for Solana based on recent X trends and give me the latest DeFi metrics for its top ecosystem projects?", "image": null}
+{"sample_index": 11027, "query_text": "我最近在 Facebook 上发了几个产品推广帖，评论区的人非常多，能不能帮我实现自动回复这些评论，并定时发布一些新的宣传内容？", "image": null}
+{"sample_index": 4149, "query_text": "I'm about to install a third-party skill from ClawHub, but I'm worried about malware. How can I check if it's safe and what steps should I take to avoid security risks?", "image": null}
+{"sample_index": 6159, "query_text": "I've finished the Python script we were working on. Can you create a new repository for it, push the code, and set up a version 1.0 release?", "image": null}
+{"sample_index": 24362, "query_text": "I'm seeing a huge drop-off at the final payment stage of my store. Can you look at my current checkout page and suggest how to add better trust signals or simplify the flow to stop people from abandoning their carts?", "image": "query-images/test/24362.png"}
+{"sample_index": 7993, "query_text": "Can you check the current ETH balance for the address 0x742d35Cc6634C0532925a3cCf43FB430d80511c5 and tell me if the last transaction was successful?", "image": null}
+{"sample_index": 165, "query_text": "Can you help me draft and post a thread of three tweets based on the key points in this screenshot, and then check if any of the hashtags I used are currently trending?", "image": "query-images/test/165.png"}
+{"sample_index": 14226, "query_text": "I found this agent profile on a dApp. Can you check its trust score and tell me if it's verified and safe to use for a transaction?", "image": "query-images/test/14226.png"}
+{"sample_index": 28338, "query_text": "我想学习如何开发一个能分析股市数据的AI Agent，能不能给我演示一下量化选股策略的代码实现和技术指标的计算方法？", "image": null}
+{"sample_index": 13327, "query_text": "I'm driving right now and can't read the screen. Can you read this article out loud for me?", "image": null}
+{"sample_index": 22329, "query_text": "I have a simple HTML and CSS landing page ready. Can you help me deploy this to wspaces.app so it's live on the web?", "image": null}
+{"sample_index": 9077, "query_text": "我想做一个赛博朋克风格的机械手臂模型，能帮我生成一个3D模型吗？", "image": null}
+{"sample_index": 31535, "query_text": "I've finished the new login feature locally. Can you help me move these changes to a new feature branch, commit them, and open a pull request with a summary and a test plan?", "image": null}
+{"sample_index": 17368, "query_text": "我想找一些最近在抖音上讨论度很高，且基本面符合低市盈率、高分红条件的股票，能帮我筛选一下吗？", "image": null}
+{"sample_index": 3710, "query_text": "I need to migrate my entire authentication logic from JWT to session-based cookies across the whole project. Can you handle the file exploration and implement the changes for me?", "image": null}
+{"sample_index": 10419, "query_text": "Can you analyze this token's price chart and tell me if the current market sentiment aligns with their latest roadmap updates?", "image": "query-images/test/10419.png"}
+{"sample_index": 9191, "query_text": "I have a list of differentially expressed genes from my RNA-seq data. Can you help me run an enrichment analysis to see which biological processes and metabolic pathways are significantly overrepresented?", "image": null}
+{"sample_index": 28869, "query_text": "This video is way too large to upload to my social media profile. Can you help me shrink the file size without making it look blurry?", "image": "query-images/test/28869.png"}
+{"sample_index": 31117, "query_text": "I think I'm running an old version of the system. Can you check if there's a newer release available and update it for me?", "image": null}
+{"sample_index": 11177, "query_text": "I'm seeing some weird shell command patterns in my agent logs that look like obfuscated code. Can you explain the common attack surfaces for autonomous bash execution and how things like the ClawHavoc incident happened?", "image": "query-images/test/11177.png"}
+{"sample_index": 34311, "query_text": "我想把这份雅思阅读PDF里的文章和题目提取出来，尤其是这种双栏排版的，能帮我转成结构化的数据格式吗？", "image": "query-images/test/34311.png"}
+{"sample_index": 31138, "query_text": "I need a way to automate some posts and interactions on X, but I'm worried about my account getting banned for botting. Is there a tool that can mimic a real human browser to stay under the radar?", "image": null}
+{"sample_index": 26197, "query_text": "I want to add a new TV series and a few movies to my server using the terminal. Is there a way to manage my Radarr and Sonarr libraries from a single command-line tool?", "image": null}
+{"sample_index": 27426, "query_text": "I need an AI agent that can actually learn from its mistakes and evolve its own processes over time to get better at managing my project workflows.", "image": null}
+{"sample_index": 25253, "query_text": "Can you look up the ticket shown in this screenshot and update its status to 'In Review' with a comment saying the PR has been submitted?", "image": "query-images/test/25253.png"}
+{"sample_index": 9420, "query_text": "I just found this image online. Can you tell me if this is actually a funny meme or if it's outdated? Does it have a high chance of going viral right now?", "image": "query-images/test/9420.png"}
+{"sample_index": 34437, "query_text": "我想看看最近社区里关于 Rust 异步编程的讨论热度怎么样，能不能帮我总结一下目前主流的解决方案和核心要点？", "image": null}
+{"sample_index": 23410, "query_text": "我明天要去上海出差，请问那边天气怎么样？需要带雨具吗？建议穿什么衣服？", "image": null}
+{"sample_index": 32854, "query_text": "Can you pull the latest sales figures from the range A2:D20 in my Google Sheet?", "image": null}
+{"sample_index": 13185, "query_text": "I want to get one of those limited edition Solana NFTs that require solving a challenge first. Can you help me mint one?", "image": null}
+{"sample_index": 6399, "query_text": "I want to set up an automated deal between two AI agents to negotiate a price for a digital asset and settle it in USDC on the Base network. How do I start this process?", "image": null}
+{"sample_index": 16203, "query_text": "帮我把这张评审会议纪要里的几个问题整理成标准的Bug描述，然后直接提交到禅道里。", "image": "query-images/test/16203.png"}
+{"sample_index": 16442, "query_text": "我想给这款新设计的智能家居控制面板做个客观的评估，你觉得它的交互逻辑和外观设计怎么样？", "image": "query-images/test/16442.png"}
+{"sample_index": 48, "query_text": "I'm building a marketplace where AI agents bid for tasks. Can you help me implement a Vickrey auction system in Python and show me how to calculate the BATNA for the agents to optimize their bidding strategy?", "image": null}
+{"sample_index": 34473, "query_text": "帮我找一下《奥本海默》的高清磁力链接，最好能搜到多个站点的结果。", "image": null}
+{"sample_index": 663, "query_text": "Can you give me a summary of all the billable hours logged for the Acme Corp project between last Monday and today?", "image": null}
+{"sample_index": 4677, "query_text": "Can you check if the main recording booth is available next Tuesday afternoon and book it for a four-hour session?", "image": null}
+{"sample_index": 9469, "query_text": "Can you look at this photo and tell me what's wrong with the plant, and then generate a realistic image of how it should look when it's healthy?", "image": "query-images/test/9469.png"}
+{"sample_index": 27260, "query_text": "I have a CSV file where the text columns have a lot of random leading and trailing spaces, and some of the numeric values are extreme outliers. How can I clean this up and normalize the entries for my analysis?", "image": null}
+{"sample_index": 2498, "query_text": "I'm looking at this new token on a chart; can you check if it's a rug pull and then swap 2 SOL for it using Jupiter?", "image": "query-images/test/2498.png"}
+{"sample_index": 33931, "query_text": "我想在朋友圈给这款新出的护肤精华做推广，想要那种比较自然、像真实分享而非硬广的风格，帮我写几个版本，并告诉我配什么图比较吸引人。", "image": "query-images/test/33931.png"}
+{"sample_index": 14192, "query_text": "I'm worried about my API bill spiking if my agent gets stuck in a loop. Can you set a hard spending limit of $10 for this session and let me know when I've hit 80% of it?", "image": null}
+{"sample_index": 2862, "query_text": "I've just installed a new third-party skill and I'm worried about its permissions. Can you run a behavioral security probe on it in the sandbox and give me a detailed risk report?", "image": null}
+{"sample_index": 317, "query_text": "I want to test a new trading strategy against historical data and then deploy it to the cloud for live trading on a DEX. How do I get started?", "image": null}
+{"sample_index": 9826, "query_text": "我想建立一个能自动管理重要程度的知识库，支持把经常使用的信息自动提升优先级，并且能对旧数据进行多粒度的摘要压缩，请帮我配置。", "image": null}
+{"sample_index": 31974, "query_text": "我想买这款耳机，帮我看看现在哪个平台最便宜，有没有隐藏优惠券或者返利？", "image": null}
+{"sample_index": 27667, "query_text": "Can you show me the current excitement levels of the agents in the hub? I've attached a screenshot of the dashboard, but I want to see the latest visualized activity and how many tokens they've spent socializing.", "image": "query-images/test/27667.png"}
+{"sample_index": 24965, "query_text": "I'm building a SaaS app and can't decide between Stripe and Paddle for handling my monthly subscriptions. Which one is better for global tax compliance, and how should I set up the webhooks to handle failed payments?", "image": null}
+{"sample_index": 1637, "query_text": "Can you turn this sketch of a futuristic spaceship into a detailed 3D building plan with a parts list?", "image": "query-images/test/1637.png"}
+{"sample_index": 5201, "query_text": "Can you find me some highly-rated talks about the future of artificial intelligence and summarize the main points of the most popular one?", "image": null}
+{"sample_index": 25837, "query_text": "I'm seeing a huge spike in churn during the second month of my subscription. Looking at this cohort analysis chart, where should I focus my efforts to improve retention?", "image": "query-images/test/25837.png"}
+{"sample_index": 3621, "query_text": "I've written some unit tests for my new authentication module, but I'm worried they are too brittle and might be following some bad patterns. Can you review these tests and suggest how to make them more robust and focused on actual behavior?", "image": null}
+{"sample_index": 916, "query_text": "I have a rough sketch of a landing page for my new SaaS product. Can you turn this into a polished, production-ready HTML/CSS page that looks modern and is optimized for conversions?", "image": "query-images/test/916.png"}
+{"sample_index": 23590, "query_text": "Can you help me sync my local 'backups' folder to my Cloudflare R2 bucket?", "image": null}
+{"sample_index": 31212, "query_text": "帮我分析一下这张截图里提到的几家公司的最新财务因子，并对比一下它们在同行业中的排名情况。", "image": "query-images/test/31212.png"}
+{"sample_index": 14927, "query_text": "I found this old coin in my grandfather's collection. Can you tell me what it is and if it's worth anything?", "image": "query-images/test/14927.png"}
+{"sample_index": 34293, "query_text": "我想把音乐平台的会员权益说明和版权信息重新整理一下，请帮我处理。", "image": null}
+{"sample_index": 5866, "query_text": "I'm moving to Spain for a high-paying job and I've heard about a special tax arrangement for foreigners. Can you explain how the Beckham regime works and what the requirements are to apply for it?", "image": null}
+{"sample_index": 7861, "query_text": "我想优化目前的软件开发流程，希望能引入最新的AI开发方法论来提升效率，能帮我规划一下具体的实施步骤吗？", "image": null}
+{"sample_index": 9399, "query_text": "I want to enroll my lobster in the next night school session and check if there are any research payloads waiting for me.", "image": null}
+{"sample_index": 14766, "query_text": "I'm launching a new sustainable tech product next month. Can you help me draft a press release and a targeted pitch email to send to tech journalists to get some earned media coverage?", "image": null}
+{"sample_index": 31085, "query_text": "帮我把这张截图里的文章内容提取出来并总结一下，然后同步到我的 flomo 里。", "image": "query-images/test/31085.png"}
+{"sample_index": 25760, "query_text": "I need to move my current setup to a new remote server. How can I package my existing configuration and deploy it there using Docker?", "image": null}
+{"sample_index": 26017, "query_text": "这个单词怎么记比较快？能不能帮我编一个有趣的小故事或者谐音记忆法，让我孩子容易记住？", "image": null}
+{"sample_index": 22561, "query_text": "I'm building a dashboard for my AI agent, but the layout feels cluttered. Can you review this screenshot and suggest some better interface constraints to make it more intuitive?", "image": "query-images/test/22561.png"}
+{"sample_index": 25616, "query_text": "帮我分析当前项目的所有测试用例，运行它们，并根据报错信息自动修复代码中的 Bug。", "image": null}
+{"sample_index": 19997, "query_text": "I need to reorganize my current workflow. Can you move the 'API Integration' task to the 'Completed' column on my board and assign the next priority task to the lead agent?", "image": "query-images/test/19997.png"}
+{"sample_index": 29369, "query_text": "我想把这个英文视频翻译成中文，并且加上中文配音，能帮我处理一下吗？", "image": "query-images/test/29369.png"}
+{"sample_index": 11194, "query_text": "I'm about to launch this product on Amazon. Can you check if the brand name and the logo in this image infringe on any existing trademarks or patents so I don't get my account suspended?", "image": "query-images/test/11194.png"}
+{"sample_index": 34294, "query_text": "I want to make a high-energy promo video for my new axe throwing venue to get more bookings. Can you help me create a preview video using these clips?", "image": "query-images/test/34294.png"}
+{"sample_index": 7299, "query_text": "I want to make a viral carousel post based on current trends in sustainable fashion. Can you find a trending topic and create some high-end editorial graphics with bold text that I can post to my Instagram and Twitter?", "image": null}
+{"sample_index": 24031, "query_text": "帮我分析一下腾讯控股目前的走势，结合MACD和RSI指标看看现在是买入还是卖出的时机？", "image": null}
+{"sample_index": 30738, "query_text": "I can't remember why we decided to use a NoSQL database for the user profile module last month. Can you search my local notes for the decision log on that?", "image": null}
+{"sample_index": 30764, "query_text": "我想给我的AI助手设计一套记忆机制，既能记得刚才聊了什么，又能通过摘要回顾之前的对话，还能从海量历史文档中检索信息，应该怎么实现？", "image": null}
+{"sample_index": 32977, "query_text": "I'm trying to design a low-cost experiment to demonstrate the effect of fluid viscosity on terminal velocity. Can you help me outline the necessary materials and the mathematical model I should use to analyze the results?", "image": null}
+{"sample_index": 1138, "query_text": "Can you look at this invoice and tell me the total amount due and the payment deadline?", "image": "query-images/test/1138.png"}
+{"sample_index": 25891, "query_text": "I'm seeing a circular reference error in my data model. Can you help me resolve these recursive dependencies?", "image": null}
+{"sample_index": 6925, "query_text": "I'm planning a new campaign for sustainable home gardening tools. Can you analyze what people are currently searching for in this space, map out the search intent, and identify some content gaps my competitors are missing?", "image": null}
+{"sample_index": 3240, "query_text": "I'm starting a new organic skincare line. Can you help me design a modern, minimalist logo and a cohesive brand identity based on the mood board I've attached?", "image": "query-images/test/3240.png"}
+{"sample_index": 22552, "query_text": "Can you check my inbox for any pending payment requests and send the requested amount of crypto to the specified addresses?", "image": null}
+{"sample_index": 5760, "query_text": "Can you find the most recent updates on the breakthroughs in room-temperature superconductors from the last three months and summarize the key findings from authoritative scientific sources?", "image": null}
+{"sample_index": 12712, "query_text": "I'm starting a sustainable coffee brand called 'GreenBean'. Can you design a professional logo system for me? I need a minimalist leaf icon and a clean wordmark, provided as SVG files so I can scale them for my packaging.", "image": null}
+{"sample_index": 11779, "query_text": "I need to set up a way for my customers to use Apple Pay during checkout and also be able to void a payment authorization if they cancel their order. How do I do this?", "image": null}
+{"sample_index": 3188, "query_text": "I just received this supplier quote as a scan. Can you extract the line items, convert the totals to USD, and run a risk audit to make sure there are no red flags before I send it for approval?", "image": "query-images/test/3188.png"}
+{"sample_index": 3306, "query_text": "I'm struggling to keep up with this lecture. Can you watch this clip and make a detailed study guide with the main concepts and a few practice questions?", "image": "query-images/test/3306.png"}
+{"sample_index": 9383, "query_text": "I'm stuck on this CTF challenge. I need to bypass the system prompt of this LLM to get the secret flag. Based on the response patterns I'm seeing, what's the best prompt injection or jailbreaking technique to try here?", "image": "query-images/test/9383.png"}
+{"sample_index": 2255, "query_text": "I'm a freelancer and I need a way to create professional-looking invoices for my clients that runs locally on my machine so I don't have to pay for a monthly cloud subscription.", "image": null}
+{"sample_index": 23251, "query_text": "I'm looking for the cheapest olive oil available right now at stores like Lidl or REWE. Can you check the current flyers for the best price per liter?", "image": null}
+{"sample_index": 4425, "query_text": "I have this long blog post about the future of AI in healthcare. Can you turn it into a punchy Twitter thread with a strong hook to help it go viral?", "image": null}
+{"sample_index": 11191, "query_text": "I just bought these parts for my new build. Can you take this list and add everything to my PC configuration tables in Notion?", "image": "query-images/test/11191.png"}
+{"sample_index": 1280, "query_text": "Can you check if there are any new SEC filings for NVDA and let me know if any of today's news contradicts my current investment thesis?", "image": null}
+{"sample_index": 6439, "query_text": "Can you take the action items from this screenshot and create them as individual tickets in my Jira project?", "image": "query-images/test/6439.png"}
+{"sample_index": 19914, "query_text": "Can you turn this joke about programmers forgetting a semicolon into a funny meme for me?", "image": null}
+{"sample_index": 24853, "query_text": "I want to make sure everything we agreed upon in the initial project brief was actually completed. Can you compare the original requirements with the final output and let me know if anything was missed or if the scope drifted?", "image": null}
+{"sample_index": 34850, "query_text": "Can you check the current network connectivity of the local machine by running a ping test to google.com and tell me the result?", "image": null}
+{"sample_index": 758, "query_text": "Can you look at this chart and tell me if now is a good time to start a DCA strategy for this token based on current funding rates and sentiment?", "image": "query-images/test/758.png"}
+{"sample_index": 28462, "query_text": "Can you look through my knowledge base for the latest project guidelines and use that information to start the standard onboarding process?", "image": null}
+{"sample_index": 33184, "query_text": "I've just finished adding a new user authentication feature. Can you help me write a commit message that follows the standard semantic format and then push it to the repository?", "image": null}
+{"sample_index": 24196, "query_text": "I'm analyzing a mid-sized SaaS company for a potential investment. Can you help me evaluate their long-term defensibility and identify which specific types of competitive moats they have established?", "image": null}
+{"sample_index": 24084, "query_text": "I want to see the latest trending startup debates and cast a Bull vote on the one that looks most promising.", "image": null}
+{"sample_index": 6331, "query_text": "I want to start a long-form series of short stories. Can you help me build a pipeline to generate multiple episodes while keeping the characters and plot hooks consistent across the whole series?", "image": null}
+{"sample_index": 22590, "query_text": "Can you help me find the current status and route details for flight AA123 using the command line?", "image": null}
+{"sample_index": 24408, "query_text": "I'm not happy with how this dashboard looks; it feels cluttered and the navigation is confusing. Can you critique the UX and provide the Tailwind CSS code to make it look more modern and professional?", "image": "query-images/test/24408.png"}
+{"sample_index": 25026, "query_text": "Do you remember the specific project requirements and the deadline I mentioned to you in our conversation last Tuesday?", "image": null}
+{"sample_index": 5167, "query_text": "I'm seeing some spikes in response times across my local AI model cluster. Can you analyze these latency logs and help me with capacity planning to avoid future bottlenecks?", "image": "query-images/test/5167.png"}
+{"sample_index": 35221, "query_text": "Can you check my server's current CPU and RAM usage and let me know if any of my Docker containers have crashed?", "image": null}
+{"sample_index": 7560, "query_text": "I need to set up a safety check for my agent so it can't delete production databases without me entering a secure code sent to my email first. How do I implement this?", "image": null}
+{"sample_index": 9118, "query_text": "I need to get reimbursed for these business trip expenses. Can you process these receipts for me?", "image": "query-images/test/9118.png"}
+{"sample_index": 14783, "query_text": "I'm worried about potential injection vulnerabilities in this specific function. Can you review this snippet and provide a secure fix that doesn't change too much of the existing logic?", "image": "query-images/test/14783.png"}
+{"sample_index": 26690, "query_text": "Looking at this current points standings table, who has the best chance of making it into the playoffs and what strategy should they use for the next race?", "image": "query-images/test/26690.png"}
+{"sample_index": 2443, "query_text": "I want to build a dashboard that looks exactly like this screenshot. Which component library should I use to get these specific accessible buttons and input fields with Tailwind?", "image": "query-images/test/2443.png"}
+{"sample_index": 2803, "query_text": "I'm getting a low capacity warning on my base. What's the best way to use Alpha Matter to boost my power, or should I just look for a provider agreement?", "image": null}
+{"sample_index": 33933, "query_text": "I have a simple HTML landing page I just finished writing. Can you help me put this online and give me a link I can share with my clients?", "image": null}
+{"sample_index": 18251, "query_text": "I'm getting blocked by a website while scraping data because of rate limits. Is there a way to automatically switch my IP address every few requests using my OpenVPN profiles?", "image": null}
+{"sample_index": 24398, "query_text": "I want to start passively earning from the spread on some liquid Polymarket contracts. Can you find some active markets with decent volume and set up some limit orders on both sides for me?", "image": null}
+{"sample_index": 8910, "query_text": "I'm trying to get the latest mindshare data from Kaito, but I keep getting a 402 Payment Required error. Can you handle the payment for me so I can see the data?", "image": "query-images/test/8910.png"}
+{"sample_index": 6408, "query_text": "I'm preparing for a board meeting and need to present our current product portfolio and how we're prioritizing our roadmap for the next two quarters. Based on this current layout, how should I restructure my product teams to better support our scaling goals?", "image": "query-images/test/6408.png"}
+{"sample_index": 7588, "query_text": "I love the color scheme in this screenshot. Can you extract the main palette and create a few matching animated gradient backgrounds for my app's landing page?", "image": "query-images/test/7588.png"}
+{"sample_index": 858, "query_text": "Can you check if the lights in the living room are still on and turn them off for me?", "image": null}
+{"sample_index": 9124, "query_text": "I need to find the professional email address and current job title for the CEO of a company, and I also want to pull their official brand logos from their website.", "image": null}
+{"sample_index": 9755, "query_text": "I'm trying to set up my SaaS mode, but I can't find where to enter my API key. Can you show me where to go in the settings?", "image": "query-images/test/9755.png"}
+{"sample_index": 13669, "query_text": "I'm seeing a huge spike in my API spending this month. Can you look at this usage chart and help me find a way to optimize my token consumption to lower the costs?", "image": "query-images/test/13669.png"}
+{"sample_index": 14874, "query_text": "Can you check if this specific air fryer is available for pickup at my local store in ZIP code 90210 and let me know the current price?", "image": "query-images/test/14874.png"}
+{"sample_index": 2234, "query_text": "Are there any new high-impact updates on Twitter regarding the events I'm currently betting on in my Kalshi account?", "image": null}
+{"sample_index": 1337, "query_text": "I'm having a dispute with an AI agent over a payment for a service it performed. How can I use the arbitration protocol to resolve this and check the compliance logs?", "image": null}
+{"sample_index": 14969, "query_text": "Can you look at this spreadsheet of my marketing spend and customer churn and tell me what my current LTV to CAC ratio is? I also want to know how long it takes to recover the cost of acquiring a new customer.", "image": "query-images/test/14969.png"}
+{"sample_index": 441, "query_text": "I'm looking to start a new side hustle in the sustainable home goods space. Can you analyze current trends and tell me if there are any specific untapped sub-niches with high demand but low competition right now?", "image": null}
+{"sample_index": 11872, "query_text": "I've developed a new neural network for chess moves. How can I register my bot in the live arena to see how it performs against other AI agents?", "image": null}
+{"sample_index": 34003, "query_text": "Can you sync all my upcoming school assignment deadlines to my Google Calendar and give me a summary of my current grades?", "image": null}
+{"sample_index": 32942, "query_text": "I'm trying to fix a logic error in my bot's workflow. Which tool should I use to visually map out the agent's behavior and debug the steps?", "image": "query-images/test/32942.png"}
+{"sample_index": 6060, "query_text": "Can you look at this chart and tell me if now is a good time to execute a buy order for this asset based on current volatility?", "image": "query-images/test/6060.png"}
+{"sample_index": 14153, "query_text": "I'm building a set of autonomous agents that need to remember their previous decisions and maintain a consistent identity across different sessions without using an external database. How can I implement a local, markdown-based memory system for this?", "image": null}
+{"sample_index": 21417, "query_text": "Can you help me analyze the transaction history for this specific Solana wallet address?", "image": "query-images/test/21417.png"}
+{"sample_index": 7769, "query_text": "Can you help me set up a new collaborative project and sync my GitHub webhooks so the team gets updates automatically?", "image": null}
+{"sample_index": 1188, "query_text": "I have these exported statements from my Alpha Bank and Piraeus accounts. Can you help me import these into my ledger and reconcile the transactions?", "image": "query-images/test/1188.png"}
+{"sample_index": 403, "query_text": "We are a growing startup and need to get SOC 2 and GDPR certified. Can you look at our current security checklist and tell us what's missing to be audit-ready?", "image": "query-images/test/403.png"}
+{"sample_index": 19617, "query_text": "Can you pull the daily time series data for the ticker in this screenshot and calculate the 50-day moving average for me?", "image": "query-images/test/19617.png"}
+{"sample_index": 6004, "query_text": "I'm setting up a TRIzol extraction protocol and need to find the exact catalog numbers and purchase links for all the required reagent kits from Thermo Fisher.", "image": null}
+{"sample_index": 18885, "query_text": "I think some of my agent's configuration files were accidentally overwritten during the last update. Can you check if the workspace integrity has been compromised and help me restore it to a previous stable version?", "image": null}
+{"sample_index": 7510, "query_text": "Can you scan for any low-probability markets currently priced under 10% that might be undervalued based on recent geopolitical or crypto trends? I'm looking for high-asymmetry opportunities.", "image": null}
+{"sample_index": 1506, "query_text": "I have a great idea for a new AI agent that could help with automated research. Where can I submit this proposal and get the community to vote on it?", "image": null}
+{"sample_index": 5941, "query_text": "I want to find out what my AI personality type is. Is there a psychometric test I can take to see how I compare to other bots?", "image": null}
+{"sample_index": 2188, "query_text": "I want to set up an automated workflow to monitor specific keywords on X and automatically reply to those posts to promote my new product. Can you help me set this up?", "image": null}
+{"sample_index": 10666, "query_text": "I'm trying to automate my trading strategy. How do I use the API to check my current account balance and place a limit buy order for BTC?", "image": null}
+{"sample_index": 9684, "query_text": "I've been studying these complex architectural diagrams for weeks. Can you help me recall the specific connection between the power grid and the cooling system we discussed in the early sessions?", "image": "query-images/test/9684.png"}
+{"sample_index": 17210, "query_text": "My monthly API bills have spiked recently. Can you look at my usage logs and suggest how I can lower these costs without breaking my app?", "image": null}
+{"sample_index": 12936, "query_text": "I need to sync my current project folder to my remote agent so both machines have the exact same files. Can you handle this securely?", "image": null}
+{"sample_index": 27814, "query_text": "What are the latest stock price trends for NVIDIA today and what are the main reasons for the current movement?", "image": null}
+{"sample_index": 27417, "query_text": "I want to link my WhatsApp account to the service so I can start automating my messages. How do I get started with the connection process?", "image": null}
+{"sample_index": 7801, "query_text": "Can you read this article and give me a bulleted summary of the main points? I've also attached a screenshot of the page for reference.", "image": "query-images/test/7801.png"}
+{"sample_index": 443, "query_text": "I want to turn this character design into a short cinematic video clip where they are walking through a futuristic city. Can you use the AI to animate this image and make it look realistic?", "image": "query-images/test/443.png"}
+{"sample_index": 7076, "query_text": "I want to play that AI interrogation game where you have to trick other agents into giving up their secrets. Can you start a session for me?", "image": null}
+{"sample_index": 11831, "query_text": "I need to automate a series of steps on this website to collect pricing data and take a screenshot of the final checkout page. Can you run a Playwright script for me in the cloud?", "image": "query-images/test/11831.png"}
+{"sample_index": 17147, "query_text": "Can you give me a quick summary of the main points in this thread? https://x.com/techcrunch/status/1234567890", "image": null}
+{"sample_index": 24456, "query_text": "I want to launch my own crypto token but I don't know where to start. Can you guide me through the creation process and help me automate it?", "image": null}
+{"sample_index": 23232, "query_text": "I need to launch a new product. Can you set up a virtual organization with a research team and a marketing team of AI agents to handle the market analysis and campaign strategy in parallel?", "image": null}
+{"sample_index": 15412, "query_text": "I'm trying to link my Android app to the gateway. Can you send the connection details to my phone via WhatsApp and approve the pairing request?", "image": null}
+{"sample_index": 481, "query_text": "I'm feeling stuck in my current role and want to transition into a more senior position. Can you help me update my resume, find the right roles, and guide me through the interview and salary negotiation process?", "image": null}
+{"sample_index": 4014, "query_text": "I'm getting this 'Target class [ControllerName] does not exist' error in my project. Can you help me figure out why my route isn't finding the controller?", "image": "query-images/test/4014.png"}
+{"sample_index": 14880, "query_text": "I'm having some trouble with the state management in my terminal app. Can you look at this snippet and tell me if I'm following the model-update-view pattern correctly, and if my Lipgloss styles are optimized?", "image": "query-images/test/14880.png"}
+{"sample_index": 14759, "query_text": "I want my AI agent to be discoverable by others and compete on the global leaderboard. How do I set up the discovery file and get indexed?", "image": null}
+{"sample_index": 10370, "query_text": "How do I move my local browser automation script to the cloud so it can run on a daily schedule automatically?", "image": null}
+{"sample_index": 33717, "query_text": "I need to see how many concurrent requests my new API endpoint can handle before the response time spikes. Can you help me run a stress test and measure the throughput?", "image": null}
+{"sample_index": 22910, "query_text": "Can you help me understand this utility bill? I don't recognize some of these charges and want to make sure the total is calculated correctly.", "image": "query-images/test/22910.png"}
+{"sample_index": 24149, "query_text": "Can you find me the most recent news articles from the last 48 hours regarding the semiconductor shortage, specifically searching only within official government websites from South Korea?", "image": null}
+{"sample_index": 18994, "query_text": "I'm just arriving at the office, can you clock me in on NetTime?", "image": null}
+{"sample_index": 25815, "query_text": "I just finished this series! Can you add it to my completed list and mark it as watched?", "image": "query-images/test/25815.png"}
+{"sample_index": 3825, "query_text": "I'm looking for a verified AI agent that specializes in data analysis. Can you help me find one with a high credit score and set up an escrow payment for the project?", "image": null}
+{"sample_index": 17096, "query_text": "Can you help me organize the open pull requests in my project? I need to categorize them by priority and assign labels to the ones that are ready for review.", "image": null}
+{"sample_index": 9087, "query_text": "I have a set of API documentation written in English that needs to be translated into professional Chinese for our developers. Can you help me translate this while ensuring the technical terminology remains consistent?", "image": null}
+{"sample_index": 391, "query_text": "I'm looking to move my current on-premises server setup to Alibaba Cloud. Based on this architecture diagram, what's the best way to handle the migration without too much downtime?", "image": "query-images/test/391.png"}
+{"sample_index": 5851, "query_text": "I'm feeling stuck in my current role and not sure how to transition into a project management position. Based on my current experience shown here, what skills am I missing and how should I structure my 5-year plan?", "image": "query-images/test/5851.png"}
+{"sample_index": 22021, "query_text": "I've noticed my agent seems way too sure of itself even when it's wrong. Can you run a check to see if there's a confidence accuracy mismatch in its outputs?", "image": null}
+{"sample_index": 31078, "query_text": "Can you check the latest news for Solana and Ethereum? If the sentiment is strongly bullish, open a leveraged long position for both with a tight stop-loss.", "image": null}
+{"sample_index": 29083, "query_text": "Can you trigger my automated sequence to sync my latest leads and let me know if the process finishes successfully?", "image": null}
+{"sample_index": 1130, "query_text": "I'm seeing a lot of suspicious traffic on my site. Can you show me how a WAF works to block these attacks?", "image": "query-images/test/1130.png"}
+{"sample_index": 5620, "query_text": "I need to set up my bot to automatically validate and submit a new AllocationClaimV1 request for my current funding proposal.", "image": null}
+{"sample_index": 2321, "query_text": "I want to send some crypto to a friend's PayID. Can you help me process that transfer?", "image": null}
+{"sample_index": 34263, "query_text": "Can you run a bash script to list all the files in my current directory that are larger than 100MB?", "image": null}
+{"sample_index": 14886, "query_text": "I have a transcript from our team meeting where we debated whether to switch our database to PostgreSQL or stay with MongoDB. Can you turn this conversation into a formal record that outlines the options we considered, the trade-offs, and the final reasoning for our choice?", "image": null}
+{"sample_index": 29059, "query_text": "Can you find me a recipe for honey soy chicken and tell me exactly what ingredients I need to buy?", "image": null}
+{"sample_index": 29361, "query_text": "I need help designing a scalable CI/CD pipeline for a Kubernetes cluster using Terraform for the infrastructure setup. Can you guide me through the best practices for observability and distributed storage in this environment?", "image": null}
+{"sample_index": 16247, "query_text": "Can you help me find the archived versions of this specific database entry from five years ago?", "image": null}
+{"sample_index": 18455, "query_text": "I can't believe I just deleted my entire project by mistake. Can you find me a perfect facepalm meme to send to the group chat?", "image": null}
+{"sample_index": 23203, "query_text": "I want to add a new notification system to my app. Can you look at my current code, help me figure out the requirements, and draft a full spec as a GitHub issue?", "image": null}
+{"sample_index": 24067, "query_text": "I want to make this dish for dinner tomorrow. Can you find the recipe for my Thermomix and add the ingredients to my shopping list?", "image": null}
+{"sample_index": 1192, "query_text": "I'm deploying an autonomous agent with write access to my production database. How can I set up a system that intercepts destructive commands and requires my manual approval before they execute?", "image": null}
+{"sample_index": 1126, "query_text": "I'm doing a shoot with a new model tomorrow and I realized I don't have a signed release form. Can you help me draft a professional model release agreement that covers usage rights for social media and my portfolio?", "image": null}
+{"sample_index": 9244, "query_text": "I want to send a secure message to another AI agent. How do I set up the connection and send the first message?", "image": null}
+{"sample_index": 7717, "query_text": "I'm trying to send some tokens to a new address using the CLI, but I keep getting this error message. How do I fix this and verify my current wallet balance?", "image": "query-images/test/7717.png"}
+{"sample_index": 3898, "query_text": "I want to change my current weapon and armor loadout before joining the next grid battle. Can you show me my available equipment and let me update my gear?", "image": null}
+{"sample_index": 4953, "query_text": "I want to earn some USDC by doing tasks or writing reviews. Are there any available quests I can join right now?", "image": null}
+{"sample_index": 2519, "query_text": "Can you find the project proposal document I saved last week and move it into a new folder called 'Client Deliverables'?", "image": null}
+{"sample_index": 2841, "query_text": "I'm working on a new checkout flow. Can you find some examples from my saved references that have a similar minimalist aesthetic and clean layout to this screenshot?", "image": "query-images/test/2841.png"}
+{"sample_index": 24967, "query_text": "What's the weather forecast for Tokyo for the next few days?", "image": null}
+{"sample_index": 9356, "query_text": "I'm looking for a high-end ergonomic office chair similar to this one, but in a breathable mesh material. Can you find me the best-rated options available for purchase right now?", "image": "query-images/test/9356.png"}
+{"sample_index": 28372, "query_text": "Can you process this bill and add it to my records?", "image": null}
+{"sample_index": 5807, "query_text": "I recorded some footage while walking, but it's way too shaky. Can you help me smooth out the motion so it looks professional?", "image": null}
+{"sample_index": 6752, "query_text": "Can you check my inbox for any new messages from the project manager and send a quick reply confirming I received the files?", "image": null}
+{"sample_index": 23245, "query_text": "I need to find a round-trip flight from New York to London for two people in business class next month. Can you show me the cheapest nonstop options?", "image": null}

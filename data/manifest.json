@@ -1,0 +1,285 @@
+{
+  "format": 1,
+  "counts": {
+    "skills": 35421,
+    "cards": 177105,
+    "test500": {
+      "queries": 500,
+      "with_image": 165
+    },
+    "train": 34221,
+    "valid": 697
+  },
+  "archives": [
+    {
+      "group": "benchmark",
+      "name": "benchmark-001.zip",
+      "bytes": 329841959,
+      "sha256": "150709ed61aa72939c8bc249850844c64d9943391427bd5c75cfae17a1cace8d"
+    },
+    {
+      "group": "training",
+      "name": "training-001.zip",
+      "bytes": 772250987,
+      "sha256": "fe4b655103e698cd6cb1d1264a6d61dbb485c7944027c2e6484e35140a1b9164"
+    },
+    {
+      "group": "training",
+      "name": "training-002.zip",
+      "bytes": 785313672,
+      "sha256": "4ce22a2b71ff1dff7aaee8e8f11440dfd2d3864f2e532d913e3d05c98a5084ce"
+    },
+    {
+      "group": "training",
+      "name": "training-003.zip",
+      "bytes": 785432992,
+      "sha256": "03058a98bcadb986fb54791f3e194f5541103e07ef7c7cb09217aac329100bf8"
+    },
+    {
+      "group": "training",
+      "name": "training-004.zip",
+      "bytes": 785874766,
+      "sha256": "1f79c351b444237796f55e56e8195945ee94d1972c7551967faf3072637c8f6e"
+    },
+    {
+      "group": "training",
+      "name": "training-005.zip",
+      "bytes": 785804210,
+      "sha256": "19950e921db00c4dc83e8fa3162ed9571d989920e42cd050a0fd240d42755fad"
+    },
+    {
+      "group": "training",
+      "name": "training-006.zip",
+      "bytes": 785426487,
+      "sha256": "d6db187ecf595d29bece82e65d9f31ace67143fa34713f5dedb8b87a40630c9c"
+    },
+    {
+      "group": "training",
+      "name": "training-007.zip",
+      "bytes": 785442809,
+      "sha256": "035b295881e598a906094d1a807ad55deca0d2d7963bbe8a7b52af426566d940"
+    },
+    {
+      "group": "training",
+      "name": "training-008.zip",
+      "bytes": 786046197,
+      "sha256": "2b3699d98b1330446fbe62cd013186e14c8c490520a8f1ece28836aae55aa696"
+    },
+    {
+      "group": "training",
+      "name": "training-009.zip",
+      "bytes": 785962996,
+      "sha256": "d237d1927f67ad63db4f982fe143207f861c87c1d030189d9ed3a4d0fa31e7fb"
+    },
+    {
+      "group": "training",
+      "name": "training-010.zip",
+      "bytes": 785605596,
+      "sha256": "205737ada9ffe0fce3b6576feda742de90a20dc95439efd5961cbdabcdc95425"
+    },
+    {
+      "group": "training",
+      "name": "training-011.zip",
+      "bytes": 786045500,
+      "sha256": "d9247ff59bf5cdb1f046417013a8ee3107a4d82b3151c40c594e0d28ed571b4d"
+    },
+    {
+      "group": "training",
+      "name": "training-012.zip",
+      "bytes": 785504136,
+      "sha256": "7eedfc3369316153a70b54e658aa0ca3b948451f108bf562b2b0da0a786a5fde"
+    },
+    {
+      "group": "training",
+      "name": "training-013.zip",
+      "bytes": 786246090,
+      "sha256": "d5448d66827c686937a2b9f4ad3475ff6caa215c2653aad173849ca731b8a47b"
+    },
+    {
+      "group": "training",
+      "name": "training-014.zip",
+      "bytes": 785593516,
+      "sha256": "004f211911015d46d7cab84a12c28c45401056d1a2ba93f155acd97db1d67fb7"
+    },
+    {
+      "group": "training",
+      "name": "training-015.zip",
+      "bytes": 785955565,
+      "sha256": "1b64fd072805b22dfc7235cea96079418ad6cdad8ac1b75d9a091ab113532ba3"
+    },
+    {
+      "group": "training",
+      "name": "training-016.zip",
+      "bytes": 785883843,
+      "sha256": "f0307466e679aefcc080d162c0006665983743761e5c6b4ed593876394f0b2f6"
+    },
+    {
+      "group": "training",
+      "name": "training-017.zip",
+      "bytes": 375949466,
+      "sha256": "41d857a1b0b6820e111e9b73cb2a2e2e1efeba54aeb3101222e76bef8091b6a3"
+    },
+    {
+      "group": "cards",
+      "name": "cards-001.zip",
+      "bytes": 787755049,
+      "sha256": "86cfa7bd55c8a9db8cab51d7b8eb1b923b85972a3f6fed4d1238ba2abc0eb392"
+    },
+    {
+      "group": "cards",
+      "name": "cards-002.zip",
+      "bytes": 787747864,
+      "sha256": "1bec8e8348f998cad875d06eb490546d8237225d923fa45f070a980dd227e625"
+    },
+    {
+      "group": "cards",
+      "name": "cards-003.zip",
+      "bytes": 787746404,
+      "sha256": "df25aae3f4bb8335ef9950284ef5ed7361bafe50524c3c6cc4235df8d94ebe46"
+    },
+    {
+      "group": "cards",
+      "name": "cards-004.zip",
+      "bytes": 787640530,
+      "sha256": "9d686c0d0b2448e2cdc36fc5784e28fefef28befdf9800f29d42254c422ae246"
+    },
+    {
+      "group": "cards",
+      "name": "cards-005.zip",
+      "bytes": 787699141,
+      "sha256": "426f4e7424eb64b6af9a2253b869d01937a71994578bf94661d5aa961826c340"
+    },
+    {
+      "group": "cards",
+      "name": "cards-006.zip",
+      "bytes": 787716081,
+      "sha256": "a80d9198f2304095256abe2378bc9c79e74c82acce4913406d57eb2f79337ee0"
+    },
+    {
+      "group": "cards",
+      "name": "cards-007.zip",
+      "bytes": 787523007,
+      "sha256": "5771fee6344e633ed739b298c2142ea9fc2bdd9a6ff98fcd952da3cb141ab612"
+    },
+    {
+      "group": "cards",
+      "name": "cards-008.zip",
+      "bytes": 787697554,
+      "sha256": "d6f40abc63be6d2d3753f1cbf62508a665b47cec5a66af627bcafac566321753"
+    },
+    {
+      "group": "cards",
+      "name": "cards-009.zip",
+      "bytes": 787742147,
+      "sha256": "e2b617e543a449a1405b961039f6fcb75c562cfc19fffea6b672f35f0f64fff5"
+    },
+    {
+      "group": "cards",
+      "name": "cards-010.zip",
+      "bytes": 787678246,
+      "sha256": "1c5f4020af94484a54cb33f3ea06d2f06aa20d7a966837f490f82c279df6018d"
+    },
+    {
+      "group": "cards",
+      "name": "cards-011.zip",
+      "bytes": 787710066,
+      "sha256": "9f8ae430c698ce3567cbe72d2e36583fe35490132661761676fa71e2d5620792"
+    },
+    {
+      "group": "cards",
+      "name": "cards-012.zip",
+      "bytes": 787712765,
+      "sha256": "e93f92158d968341d0a4f31ccc791c300b1acb9b0b1257551403e4c26b050177"
+    },
+    {
+      "group": "cards",
+      "name": "cards-013.zip",
+      "bytes": 787756007,
+      "sha256": "77fcccb0289c307af59471aadafd438022d39022fe8b53d6a2c02c7b91b4b3fe"
+    },
+    {
+      "group": "cards",
+      "name": "cards-014.zip",
+      "bytes": 787497091,
+      "sha256": "8307a8855cab8d415af13296bf93995746db8b14330e5e890c7a122434d9a06e"
+    },
+    {
+      "group": "cards",
+      "name": "cards-015.zip",
+      "bytes": 787713402,
+      "sha256": "a6fc0e12a1bab251b8b11ec941cde14d308cc5da4b04ed77ad2a291fd03b7d91"
+    },
+    {
+      "group": "cards",
+      "name": "cards-016.zip",
+      "bytes": 787663585,
+      "sha256": "4d4ad80d34fe66a7f6d8cbf9afadb64b61eef46cad6bb21c225350c843ac1e25"
+    },
+    {
+      "group": "cards",
+      "name": "cards-017.zip",
+      "bytes": 787514995,
+      "sha256": "5631e042bae8627504038498529a68a4f539712798be1a50cb08a3b8faa989c9"
+    },
+    {
+      "group": "cards",
+      "name": "cards-018.zip",
+      "bytes": 787729213,
+      "sha256": "7d17173e17667e7d75849dcffed55fd8acc2340da1ae54f6859d70bee3829450"
+    },
+    {
+      "group": "cards",
+      "name": "cards-019.zip",
+      "bytes": 787690453,
+      "sha256": "7dbe1e307984ad3f76ba6a14fe586b2bad0f94c1eb70be82afd28d1b43df24de"
+    },
+    {
+      "group": "cards",
+      "name": "cards-020.zip",
+      "bytes": 787498809,
+      "sha256": "f7582c68a04081f97129b77574934de0fa5191d1684f60664af497776357f85f"
+    },
+    {
+      "group": "cards",
+      "name": "cards-021.zip",
+      "bytes": 787766996,
+      "sha256": "3fc2f48481ee13466b5ddd425834ec3f7c34e4a5a08e015ba0896615244333f4"
+    },
+    {
+      "group": "cards",
+      "name": "cards-022.zip",
+      "bytes": 787682450,
+      "sha256": "4db6639fd2785795a6265f6828570f2984de3b4acab515329befd001a3695122"
+    },
+    {
+      "group": "cards",
+      "name": "cards-023.zip",
+      "bytes": 787612978,
+      "sha256": "ad26d7aae831ebf1feb18baf1ef0dd961c8ae6562862edbba90001c09937c78a"
+    },
+    {
+      "group": "cards",
+      "name": "cards-024.zip",
+      "bytes": 787695281,
+      "sha256": "f32c06864ae0f77a6ab1cdfd5440e71077e3416eda1f05015f2e141995053921"
+    },
+    {
+      "group": "cards",
+      "name": "cards-025.zip",
+      "bytes": 787994684,
+      "sha256": "c0652ea21b159f7f43d5aacf9fe0d919435362bd7bff60a18c5a6c95eb37b87b"
+    },
+    {
+      "group": "cards",
+      "name": "cards-026.zip",
+      "bytes": 788016258,
+      "sha256": "a0942226c60b94f50d9702c44451043eb8b15d454b52f753a6a28c2bb34b1f35"
+    },
+    {
+      "group": "cards",
+      "name": "cards-027.zip",
+      "bytes": 393942865,
+      "sha256": "1ee09355dbafe96882b172999d28bb2cf74aa6225efb1a69e7980764d0c5b76e"
+    }
+  ]
+}
