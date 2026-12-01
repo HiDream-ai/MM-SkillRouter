@@ -6,7 +6,7 @@ Siqi Wan, Jingwen Chen, Yehao Li, Yingwei Pan, Ting Yao, and Tao Mei
 
 [Paper](https://doi.org/10.1145/3841452.3841490) · [Dataset guide](docs/data.md)
 
-Given a user request and an optional reference image, which skill should an agent load? **MM-SkillBench** pairs routing queries with a searchable collection of agent skills. Each skill has its original instructions, a text summary, a structured schema, and visual cards that describe when and how to use it. **MM-SkillRouter** first recalls candidate skills with the MMSR-Emb bi-encoder, then scores each of the top 20 query–skill pairs with the MMSR-Rank cross-encoder.
+MM-SkillBench pairs user requests and optional reference images with a searchable library of agent skills. Each skill includes its original instructions, a text summary, a structured schema and visual cards. MM-SkillRouter recalls skills with the MMSR-Emb bi-encoder and then reranks the top 20 candidates with the MMSR-Rank cross-encoder.
 
 
 ## Benchmark
@@ -17,24 +17,31 @@ Given a user request and an optional reference image, which skill should an agen
 | Main test | 500 queries | 165 with a reference image and 335 text-only queries. Includes 371 English and 129 Chinese queries |
 
 
-
-## Evaluation
+## Evaluate MM-SkillRouter
 
 Place the ZIP assets listed in `data/manifest.json` in `archives/`. 
-
-```bash
-python scripts/unpack.py --archives archives --groups benchmark --out datasets/bench
-python -m router.score --data datasets/bench --split 500 --predictions runs/score-500.jsonl
-```
-
-### Run a multimodal router
-
-
 ```bash
 python -m pip install -r requirements-model.txt
-python scripts/unpack.py --archives archives --groups benchmark cards --out datasets/mm
-python -m router.score --data datasets/mm --split 500 --predictions runs/mm-500/retrieval.jsonl
-python -m router.score --data datasets/mm --split 500 --predictions runs/mm-500/reranked.jsonl
+python scripts/unpack.py --archives archives \
+  --groups benchmark cards evaluation --out datasets/mm
+python scripts/evaluate_mmsr_emb.py --data-dir datasets/mm \
+  --model-path "$MMSR_EMB" --output-root runs/retrieval --batch-size 1
+python scripts/evaluate_multimodal_reranker_pairs.py --data-dir datasets/mm \
+  --source-root runs/retrieval --model-path "$MMSR_RANK" \
+  --output-root runs/reranking --batch-size 1
+```
+
+
+
+### Score predictions
+
+```bash
+python scripts/score_predictions.py --data-dir datasets/mm \
+  --predictions runs/retrieval/results/mmsr_emb_correct/custom_multimodal_full/retrieval_predictions.jsonl \
+  --stage retrieval
+python scripts/score_predictions.py --data-dir datasets/mm \
+  --predictions runs/reranking/results/ours/custom_multimodal_full/pipeline_predictions.jsonl \
+  --stage pipeline
 ```
 
 

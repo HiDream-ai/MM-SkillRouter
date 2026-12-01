@@ -280,6 +280,12 @@
       "name": "cards-027.zip",
       "bytes": 393942865,
       "sha256": "1ee09355dbafe96882b172999d28bb2cf74aa6225efb1a69e7980764d0c5b76e"
+    },
+    {
+      "group": "evaluation",
+      "name": "evaluation-001.zip",
+      "bytes": 10829522,
+      "sha256": "d0c5ff2b3f31faea4122b63882c111e2978da90d2940a6df69afe0491c8c6446"
     }
   ]
 }

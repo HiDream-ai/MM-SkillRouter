@@ -13,7 +13,7 @@ def main():
     p.add_argument("--archives", type=Path, required=True)
     p.add_argument("--manifest", type=Path, default=Path(__file__).resolve().parents[1]/"data/manifest.json")
     p.add_argument("--out", type=Path, required=True)
-    p.add_argument("--groups", nargs="+", choices=["benchmark","cards","training"], default=["benchmark","cards","training"])
+    p.add_argument("--groups", nargs="+", choices=["benchmark","cards","training","evaluation"], default=["benchmark","cards","training","evaluation"])
     args = p.parse_args()
     if args.out.exists():
         p.error("Choose a new output directory.")

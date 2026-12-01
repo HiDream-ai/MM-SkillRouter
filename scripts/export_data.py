@@ -5,6 +5,7 @@ import json
 import re
 import zipfile
 from pathlib import Path
+from export_eval_pool import export as export_eval_pool
 
 
 def rows(path):
@@ -125,11 +126,13 @@ def main():
                 write_row(out,{"sample_index":idx,"query_text":r["query"],"image":image,
                     "positive_skill_id":by_index[idx],"negative_skill_ids":[skill(s) for s in r["negative_skill_ids"]]})
         counts[split] = len(seen)
+    export_eval_pool(root / "pools/skills_pool_summary_multimodal_v1.jsonl", work / "evaluation_skills.jsonl")
     parts = []
     for group, entries in [
-        ("benchmark",[(p.name,p) for p in sorted(work.glob("*.jsonl")) if p.stem not in ("train","valid")]+sorted(query_images.items())),
+        ("benchmark",[(p.name,p) for p in sorted(work.glob("*.jsonl")) if p.stem not in ("train","valid","evaluation_skills")]+sorted(query_images.items())),
         ("training",[(f"{s}.jsonl",work/f"{s}.jsonl") for s in ("train","valid")]+sorted(train_images.items())),
-        ("cards",sorted(cards.items()))]:
+        ("cards",sorted(cards.items())),
+        ("evaluation",[("evaluation_skills.jsonl",work/"evaluation_skills.jsonl")])]:
         print("Packing",group,len(entries),flush=True)
         parts.extend(archive(group,entries,output))
     (output/"manifest.json").write_text(json.dumps({"format":1,"counts":counts,"archives":parts},indent=2)+"\n")

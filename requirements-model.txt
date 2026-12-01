@@ -7,3 +7,4 @@ tqdm
 Pillow
 
 pydantic>=2.7,<3
+numpy
