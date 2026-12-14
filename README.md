@@ -11,7 +11,7 @@ Yingwei Pan<sup>2</sup>, Ting Yao<sup>2</sup>, Tao Mei<sup>2</sup>
 
 <sup>1</sup> University of Science and Technology of China &nbsp; <sup>2</sup> HiDream.ai
 
-[**Paper**](https://doi.org/10.1145/3841452.3841490) · [**Dataset**](#mm-skillbench) · [**Quick Start**](#quick-start) 
+[**Paper**](https://doi.org/10.1145/3841452.3841490) · [**Dataset**](https://huggingface.co/datasets/siqi72/MM-SkillBench) · [**Quick Start**](#quick-start) · [**Evaluation**](#evaluation)
 
 </div>
 
@@ -45,35 +45,38 @@ The construction pipeline parses skill documents and code into a structured sche
 
 ### Dataset at a glance
 
-The following statistics describe the archived data indexed by [`data/manifest.json`](data/manifest.json).
+The [Hugging Face release](https://huggingface.co/datasets/siqi72/MM-SkillBench) contains the candidate skill library. This repository provides the test queries, relevance judgments, and routing code.
 
 | Component | Size | Contents |
 | --- | ---: | --- |
-| Candidate skill library | 35,421 skills | Original instructions, generated summaries, structured schemas, and card references |
+| Candidate skill library | 35,421 skills | Original instructions, generated summaries, structured schemas, and one selected PNG per skill |
 | Main evaluation set | 500 queries | 165 image-bearing queries and 335 text-only queries |
 | Query languages | 371 English · 129 Chinese | The same labels and candidate pool across modalities |
 
 
-### Data access
-
-The [500 test queries](data/test/queries-500.jsonl) and [relevance judgments](data/test/qrels-500.jsonl) are included in this repository. 
-| Resource | Location or status |
-| --- | --- |
-| Test queries and labels | [`data/test/`](data/test/) |
-| Archive filenames, sizes, and SHA-256 hashes | [`data/manifest.json`](data/manifest.json) |
-| Full archive download links | Pending publication |
-| Final MMSR model checkpoints | Pending publication |
-
-
-| Archive group | Extracted content |
-| --- | --- |
-| `benchmark` | `skills.jsonl`, `queries-500.jsonl`, `qrels-500.jsonl`, and test-query images |
-| `cards` | Candidate and verified skill-card PNGs |
-| `evaluation` | `evaluation_skills.jsonl`, preserving the original evaluation text and selected card |
-
-The optional `training` group contains the archived training and validation data.
-
 ## Quick Start
+
+### Explore the skill library
+
+Download the [skill archive](https://huggingface.co/datasets/siqi72/MM-SkillBench/resolve/main/skills.zip) (4.38 GB), [index](https://huggingface.co/datasets/siqi72/MM-SkillBench/resolve/main/skill_index.jsonl), and [checksum](https://huggingface.co/datasets/siqi72/MM-SkillBench/resolve/main/skills.zip.sha256). You can inspect the data with Python 3 on a CPU.
+
+```bash
+base=https://huggingface.co/datasets/siqi72/MM-SkillBench/resolve/main
+for file in skill_index.jsonl skills.zip.sha256 skills.zip; do
+  curl -fL --retry 3 -o "$file" "$base/$file" || exit 1
+done
+sha256sum -c skills.zip.sha256 && python -m zipfile -e skills.zip datasets/library
+```
+
+```text
+datasets/library/skills/class_000/custom_skill-00027/
+├── SKILL.md
+├── skill_summary.txt
+├── skill_schema.json
+└── candidate_2_query_match_skill_card.png
+```
+
+Each directory contains the highest-ranked card out of five generated views. The candidate number identifies the view, so the filename varies by skill. The [dataset card](https://huggingface.co/datasets/siqi72/MM-SkillBench#read-a-skill-without-extracting-the-archive) shows how to read one example directly from the ZIP.
 
 ### 1. Install
 
